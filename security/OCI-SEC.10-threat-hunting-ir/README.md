@@ -1,6 +1,6 @@
 # OCI-SEC.10 · Threat hunting and incident response
 
-At 02:37 an alert says a policy was changed by `john.smith` from an unknown IP. This project gives AgbabuLLC's responders four things for that moment:
+At 10:15 on a Tuesday, an alert says a policy was changed by `john.smith` from an unknown IP. This project gives AgbabuLLC's responders four things for that moment:
 
 1. Five hunting queries.
 2. A containment script that removes **every** credential type.
