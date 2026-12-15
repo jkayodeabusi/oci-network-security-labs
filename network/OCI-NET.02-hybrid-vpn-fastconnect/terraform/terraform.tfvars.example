@@ -1,0 +1,8 @@
+tenancy_ocid     = "ocid1.tenancy.oc1..aaaa"
+region           = "uk-london-1"
+compartment_ocid = "ocid1.compartment.oc1..aaaa"
+
+cpe_ip_address = "203.0.113.1" # your router's public IP for real tunnels
+# shared_secret  = "use-a-32+-char-random-key"   # or leave unset and let OCI generate
+# enable_fastconnect         = true
+# fastconnect_provider_regex = "Equinix"

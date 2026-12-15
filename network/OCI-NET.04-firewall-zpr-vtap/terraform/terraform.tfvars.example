@@ -1,0 +1,9 @@
+tenancy_ocid     = "ocid1.tenancy.oc1..aaaa"
+region           = "uk-london-1"
+home_region      = "uk-london-1"
+compartment_ocid = "ocid1.compartment.oc1..aaaa"
+
+# enable_network_firewall  = true   # ⚠️ ~$2.75/hour from creation: destroy the same day
+# enable_zpr_configuration = false  # if ZPR is already enabled in your tenancy
+# break_open_db_nsg        = true   # break-it: only ZPR now blocks web > db
+# enable_vtap              = true

@@ -1,0 +1,3 @@
+tenancy_ocid = "ocid1.tenancy.oc1..aaaa"
+region       = "uk-london-1"
+home_region  = "uk-london-1"

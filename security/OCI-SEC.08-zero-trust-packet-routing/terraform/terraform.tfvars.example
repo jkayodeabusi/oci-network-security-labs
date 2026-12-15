@@ -1,0 +1,6 @@
+tenancy_ocid = "ocid1.tenancy.oc1..aaaa"
+region       = "uk-london-1"
+home_region  = "uk-london-1"
+
+# enable_zpr_configuration = false  # ZPR already enabled (e.g. by OCI-NET.04)
+# break_open_db_nsg        = true   # break-it: only ZPR now blocks web > db

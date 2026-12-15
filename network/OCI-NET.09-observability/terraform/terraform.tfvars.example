@@ -1,0 +1,8 @@
+tenancy_ocid     = "ocid1.tenancy.oc1..aaaa"
+region           = "uk-london-1"
+home_region      = "uk-london-1"
+compartment_ocid = "ocid1.compartment.oc1..aaaa"
+
+alert_email = "you@example.com"
+# enable_logging_analytics = true  # after OCI-NET.06 onboarded Logging Analytics
+# include_firewall_logs    = true  # only while OCI-NET.04's firewall exists

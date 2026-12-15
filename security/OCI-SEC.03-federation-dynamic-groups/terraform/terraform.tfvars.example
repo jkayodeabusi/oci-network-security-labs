@@ -1,0 +1,4 @@
+tenancy_ocid      = "ocid1.tenancy.oc1..aaaa"
+region            = "uk-london-1"
+home_region       = "uk-london-1"
+corp_public_cidrs = ["198.51.100.0/24"] # your office / VPN egress ranges

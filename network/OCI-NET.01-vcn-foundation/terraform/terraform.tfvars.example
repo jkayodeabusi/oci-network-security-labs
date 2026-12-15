@@ -1,0 +1,8 @@
+tenancy_ocid     = "ocid1.tenancy.oc1..aaaa"
+region           = "uk-london-1"
+compartment_ocid = "ocid1.compartment.oc1..aaaa" # your network compartment
+# config_file_profile = "DEFAULT"
+
+# Later projects flip these:
+# route_onprem_via_drg = true   # OCI-NET.02
+# zpr_vcn_value        = "prod" # OCI-NET.04

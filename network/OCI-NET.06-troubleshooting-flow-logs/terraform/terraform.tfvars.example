@@ -1,0 +1,7 @@
+tenancy_ocid     = "ocid1.tenancy.oc1..aaaa"
+region           = "uk-london-1"
+home_region      = "uk-london-1"
+compartment_ocid = "ocid1.compartment.oc1..aaaa"
+
+# enable_logging_analytics = true  # tenancy-wide onboarding; check pricing first
+# la_already_onboarded     = true  # if Logging Analytics is already on

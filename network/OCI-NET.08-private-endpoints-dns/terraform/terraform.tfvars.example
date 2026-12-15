@@ -1,0 +1,6 @@
+tenancy_ocid     = "ocid1.tenancy.oc1..aaaa"
+region           = "uk-london-1"
+compartment_ocid = "ocid1.compartment.oc1..aaaa"
+
+# onprem_dns_ips     = ["192.168.1.53"]
+# enable_private_adb = true   # ⚠️ paid ADB (2 ECPU minimum): destroy the same day

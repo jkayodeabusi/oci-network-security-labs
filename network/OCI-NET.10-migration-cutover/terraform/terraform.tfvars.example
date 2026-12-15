@@ -1,0 +1,7 @@
+tenancy_ocid     = "ocid1.tenancy.oc1..aaaa"
+region           = "uk-london-1"
+compartment_ocid = "ocid1.compartment.oc1..aaaa"
+
+# enable_migration_vpn = true
+# migration_cpe_ip     = "x.x.x.x"   # on-prem device for the migration only
+# remove_after         = "2027-01-31"

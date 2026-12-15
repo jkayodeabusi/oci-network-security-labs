@@ -1,0 +1,7 @@
+tenancy_ocid = "ocid1.tenancy.oc1..aaaa"
+region       = "uk-london-1"
+home_region  = "uk-london-1"
+
+incident_id = "lab-0001"
+# webhook_url        = "https://hooks.example.com/..."  # chat/ticket webhook
+# evidence_lock_time = "2027-01-01T00:00:00Z"            # ⚠️ permanent; leave unset in a lab

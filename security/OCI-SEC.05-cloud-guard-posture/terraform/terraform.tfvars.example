@@ -1,0 +1,7 @@
+tenancy_ocid = "ocid1.tenancy.oc1..aaaa"
+region       = "uk-london-1"
+home_region  = "uk-london-1"
+
+# manage_cloud_guard_enablement = false  # Cloud Guard already on and owned elsewhere
+# enable_security_zone          = false
+# enable_vss                    = false

@@ -1,0 +1,66 @@
+# Checks every lab without touching OCI: terraform fmt + validate (no credentials, no backend),
+# shell syntax for the scripts, and a scan for real OCIDs in shipped files.
+name: lab-checks
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  terraform:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        lab:
+          - network/OCI-NET.01-vcn-foundation
+          - network/OCI-NET.02-hybrid-vpn-fastconnect
+          - network/OCI-NET.03-hub-spoke-transit
+          - network/OCI-NET.04-firewall-zpr-vtap
+          - network/OCI-NET.05-app-delivery-dns
+          - network/OCI-NET.06-troubleshooting-flow-logs
+          - network/OCI-NET.07-multi-region-dr
+          - network/OCI-NET.08-private-endpoints-dns
+          - network/OCI-NET.09-observability
+          - network/OCI-NET.10-migration-cutover
+          - security/OCI-SEC.01-secure-landing-zone
+          - security/OCI-SEC.02-hub-spoke-network-security
+          - security/OCI-SEC.03-federation-dynamic-groups
+          - security/OCI-SEC.04-vault-encryption
+          - security/OCI-SEC.05-cloud-guard-posture
+          - security/OCI-SEC.06-security-operations
+          - security/OCI-SEC.07-identity-domains-pam
+          - security/OCI-SEC.08-zero-trust-packet-routing
+          - security/OCI-SEC.09-data-classification
+          - security/OCI-SEC.10-threat-hunting-ir
+    steps:
+      - uses: actions/checkout@v4
+      - uses: hashicorp/setup-terraform@v3
+        with:
+          terraform_version: "1.5.7" # the oldest version Resource Manager runs; newer syntax fails here first
+      - name: fmt
+        run: terraform -chdir=${{ matrix.lab }}/terraform fmt -check -recursive
+      - name: validate
+        run: |
+          terraform -chdir=${{ matrix.lab }}/terraform init -backend=false -input=false
+          terraform -chdir=${{ matrix.lab }}/terraform validate
+  shell:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: bash -n
+        run: |
+          rc=0
+          for f in $(find . -name '*.sh' -not -path './.git/*'); do bash -n "$f" || rc=1; done
+          exit $rc
+  no-real-ocids:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: scan
+        run: |
+          # Placeholders look like ocid1.tenancy.oc1..aaaa; a real OCID has a long unique suffix.
+          if grep -rEn --exclude-dir=.git --exclude-dir=.terraform 'ocid1\.[a-z0-9]+\.oc[0-9]+\.[a-z0-9-]*\.[a-z0-9]{20,}' .; then
+            echo "Real-looking OCID above: replace it with a placeholder before pushing."; exit 1
+          fi

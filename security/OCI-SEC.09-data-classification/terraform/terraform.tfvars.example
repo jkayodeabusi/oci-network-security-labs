@@ -1,0 +1,9 @@
+tenancy_ocid = "ocid1.tenancy.oc1..aaaa"
+region       = "uk-london-1"
+home_region  = "uk-london-1"
+
+adb_mode     = "always_free"
+client_cidrs = ["198.51.100.7/32"]   # your public IP
+
+# adb_mode         = "paid_private"  # ⚠️ paid: private endpoint + CMK in oci-sec-workloads
+# enable_discovery = true            # after sql/01-seed.sql

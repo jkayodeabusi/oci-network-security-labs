@@ -1,0 +1,24 @@
+#!/bin/bash
+# Test endpoint: answers HTTP on port ${port} (and /health) so curl and Path Analyzer have a target.
+systemctl disable --now firewalld
+cat > /opt/app.py <<'PY'
+import http.server, socket
+class H(http.server.BaseHTTPRequestHandler):
+    def do_GET(self):
+        self.send_response(200)
+        self.end_headers()
+        self.wfile.write(f"{socket.gethostname()} ok {self.path}\n".encode())
+http.server.ThreadingHTTPServer(("", ${port}), H).serve_forever()
+PY
+cat > /etc/systemd/system/labapp.service <<'UNIT'
+[Unit]
+Description=lab test endpoint
+After=network-online.target
+[Service]
+ExecStart=/usr/bin/python3 /opt/app.py
+Restart=always
+[Install]
+WantedBy=multi-user.target
+UNIT
+systemctl daemon-reload
+systemctl enable --now labapp

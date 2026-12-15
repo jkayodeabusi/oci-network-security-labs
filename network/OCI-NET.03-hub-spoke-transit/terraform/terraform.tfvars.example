@@ -1,0 +1,12 @@
+tenancy_ocid     = "ocid1.tenancy.oc1..aaaa"
+region           = "uk-london-1"
+compartment_ocid = "ocid1.compartment.oc1..aaaa"
+
+# enable_test_instances = true          # a web server in each spoke for curl tests
+# After OCI-NET.04 deploys the Network Firewall:
+# next_hop_ip      = "10.100.0.20"
+# deploy_router_vm = false
+# After OCI-NET.07 builds the DR hub:
+# extra_hub_to_drg_cidrs = ["10.200.0.0/16"]
+# If A1 capacity or the Always Free limit blocks you:
+# instance_shape = "VM.Standard.E5.Flex"

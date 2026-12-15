@@ -1,0 +1,6 @@
+tenancy_ocid = "ocid1.tenancy.oc1..aaaa"
+region       = "uk-london-1"
+home_region  = "uk-london-1"
+
+# vault_type        = "VIRTUAL_PRIVATE"  # ⚠️ billed per vault-hour, check pricing first
+# enable_shred_demo = false

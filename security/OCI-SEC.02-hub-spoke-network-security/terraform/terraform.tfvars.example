@@ -1,0 +1,8 @@
+tenancy_ocid        = "ocid1.tenancy.oc1..aaaa"
+region              = "uk-london-1"
+home_region         = "uk-london-1"
+bastion_client_cidr = "198.51.100.7/32" # your public IP: curl -s https://checkip.amazonaws.com
+
+# parent_compartment_ocid = "ocid1.compartment.oc1..aaaa"  # if OCI-SEC.01 used one
+# zpr_attributes = true   # after OCI-SEC.08 created the oci-sec-tiers namespace
+# enable_waf     = false

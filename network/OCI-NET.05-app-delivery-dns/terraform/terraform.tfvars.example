@@ -1,0 +1,8 @@
+tenancy_ocid     = "ocid1.tenancy.oc1..aaaa"
+region           = "uk-london-1"
+compartment_ocid = "ocid1.compartment.oc1..aaaa"
+
+public_zone_name = "example.com" # a domain you own, for a working DNSSEC chain
+# zpr_web_attribute   = true          # after OCI-NET.04 + zpr_vcn_value in OCI-NET.01
+# secondary_answer_ip = "x.x.x.x"     # DR load balancer (OCI-NET.07)
+# www_ttl             = 30            # OCI-NET.10 cutover schedule
