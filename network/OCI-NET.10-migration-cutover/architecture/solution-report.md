@@ -15,7 +15,7 @@
 
 ## 1. The business scenario
 
-Cutover night is where migrations fail. AgbabuLLC's plan: lower the TTL a week ahead, keep a temporary IPSec tunnel for data sync and a parallel run, point www at on-prem explicitly the day before, then switch with one variable. Four alarms are the gates, and a script turns their state into GO or NO-GO. If any gate fires after the switch, the rollback is the same variable set back.
+Cutover day is where migrations fail. AgbabuLLC's plan: lower the TTL a week ahead, keep a temporary IPSec tunnel for data sync and a parallel run, point www at on-prem explicitly the day before, then switch with one variable. Four alarms are the gates, and a script turns their state into GO or NO-GO. If any gate fires after the switch, the rollback is the same variable set back.
 
 ## 2. The journey, step by step
 

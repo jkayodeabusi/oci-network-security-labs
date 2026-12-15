@@ -1,6 +1,6 @@
 # OCI-NET.10: threat notes
 
-A short STRIDE pass on cutover night. Nothing here has been tested against a live tenancy yet.
+A short STRIDE pass on cutover day. Nothing here has been tested against a live tenancy yet.
 
 | Threat | Example at AgbabuLLC | Control in this lab | Left for later |
 |---|---|---|---|
