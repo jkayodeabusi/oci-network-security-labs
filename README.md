@@ -5,6 +5,7 @@ There are two Oracle Cloud Infrastructure portfolios of ten projects each: **net
 - **Terraform** that builds the end state.
 - A **console click-through guide** that reaches the same state by hand.
 - A **README** with the case, the build, a *Prove it* checklist and the clean-up.
+- An **architecture report** in `architecture/`: an interactive page with the drawing (Oracle's official icons), paths, build phases and a step-by-step journey, plus the same content in Markdown with a Mermaid diagram. All 20 are listed at [https://jkayodeabusi.github.io/oci-network-security-labs/](https://jkayodeabusi.github.io/oci-network-security-labs/).
 
 The projects started as two console-only portfolio documents. Before anything was built, every step was checked against Oracle's documentation and the OCI Terraform provider's schema. Steps that would fail, give the wrong result without an error, or cost a lot or be impossible to undo were fixed. Each fix is marked **Fixed:** in the guides. The full list, with reasons, is in [docs/source-review.md](docs/source-review.md).
 
@@ -14,33 +15,33 @@ The projects started as two console-only portfolio documents. Before anything wa
 
 ## Network portfolio (`oci-net-*`)
 
-| ID | Project | Needs |
-|---|---|---|
-| OCI-NET.01 | [VCN foundation and segmentation](network/OCI-NET.01-vcn-foundation/) | none |
-| OCI-NET.02 | [Hybrid connectivity: Site-to-Site VPN and FastConnect](network/OCI-NET.02-hybrid-vpn-fastconnect/) | .01 |
-| OCI-NET.03 | [Hub-and-spoke with transit routing](network/OCI-NET.03-hub-spoke-transit/) | .01 |
-| OCI-NET.04 | [Network Firewall, Zero Trust Packet Routing and VTAP](network/OCI-NET.04-firewall-zpr-vtap/) | .01, .03 |
-| OCI-NET.05 | [Application delivery and DNS](network/OCI-NET.05-app-delivery-dns/) | .01, .04 |
-| OCI-NET.06 | [Troubleshooting with flow logs and Path Analyzer](network/OCI-NET.06-troubleshooting-flow-logs/) | .01 (+ .04 endpoints) |
-| OCI-NET.07 | [Multi-region disaster recovery network](network/OCI-NET.07-multi-region-dr/) | .01, .03 (paid account) |
-| OCI-NET.08 | [Private endpoints and hybrid DNS](network/OCI-NET.08-private-endpoints-dns/) | .01, .05 |
-| OCI-NET.09 | [Network observability](network/OCI-NET.09-observability/) | .03, .06 |
-| OCI-NET.10 | [Data-centre migration and DNS cutover](network/OCI-NET.10-migration-cutover/) | .05, .09 |
+| ID | Project | Needs | Report |
+|---|---|---|---|
+| OCI-NET.01 | [VCN foundation and segmentation](network/OCI-NET.01-vcn-foundation/) | none | [interactive](https://jkayodeabusi.github.io/oci-network-security-labs/network/OCI-NET.01-vcn-foundation/architecture/solution-report.html) |
+| OCI-NET.02 | [Hybrid connectivity: Site-to-Site VPN and FastConnect](network/OCI-NET.02-hybrid-vpn-fastconnect/) | .01 | [interactive](https://jkayodeabusi.github.io/oci-network-security-labs/network/OCI-NET.02-hybrid-vpn-fastconnect/architecture/solution-report.html) |
+| OCI-NET.03 | [Hub-and-spoke with transit routing](network/OCI-NET.03-hub-spoke-transit/) | .01 | [interactive](https://jkayodeabusi.github.io/oci-network-security-labs/network/OCI-NET.03-hub-spoke-transit/architecture/solution-report.html) |
+| OCI-NET.04 | [Network Firewall, Zero Trust Packet Routing and VTAP](network/OCI-NET.04-firewall-zpr-vtap/) | .01, .03 | [interactive](https://jkayodeabusi.github.io/oci-network-security-labs/network/OCI-NET.04-firewall-zpr-vtap/architecture/solution-report.html) |
+| OCI-NET.05 | [Application delivery and DNS](network/OCI-NET.05-app-delivery-dns/) | .01, .04 | [interactive](https://jkayodeabusi.github.io/oci-network-security-labs/network/OCI-NET.05-app-delivery-dns/architecture/solution-report.html) |
+| OCI-NET.06 | [Troubleshooting with flow logs and Path Analyzer](network/OCI-NET.06-troubleshooting-flow-logs/) | .01 (+ .04 endpoints) | [interactive](https://jkayodeabusi.github.io/oci-network-security-labs/network/OCI-NET.06-troubleshooting-flow-logs/architecture/solution-report.html) |
+| OCI-NET.07 | [Multi-region disaster recovery network](network/OCI-NET.07-multi-region-dr/) | .01, .03 (paid account) | [interactive](https://jkayodeabusi.github.io/oci-network-security-labs/network/OCI-NET.07-multi-region-dr/architecture/solution-report.html) |
+| OCI-NET.08 | [Private endpoints and hybrid DNS](network/OCI-NET.08-private-endpoints-dns/) | .01, .05 | [interactive](https://jkayodeabusi.github.io/oci-network-security-labs/network/OCI-NET.08-private-endpoints-dns/architecture/solution-report.html) |
+| OCI-NET.09 | [Network observability](network/OCI-NET.09-observability/) | .03, .06 | [interactive](https://jkayodeabusi.github.io/oci-network-security-labs/network/OCI-NET.09-observability/architecture/solution-report.html) |
+| OCI-NET.10 | [Data-centre migration and DNS cutover](network/OCI-NET.10-migration-cutover/) | .05, .09 | [interactive](https://jkayodeabusi.github.io/oci-network-security-labs/network/OCI-NET.10-migration-cutover/architecture/solution-report.html) |
 
 ## Security portfolio (`oci-sec-*`)
 
-| ID | Project | Needs |
-|---|---|---|
-| OCI-SEC.01 | [Secure landing zone](security/OCI-SEC.01-secure-landing-zone/) | none |
-| OCI-SEC.02 | [Hub-and-spoke network security (WAF, Bastion, NSGs)](security/OCI-SEC.02-hub-spoke-network-security/) | .01 |
-| OCI-SEC.03 | [Federation, dynamic groups and network sources](security/OCI-SEC.03-federation-dynamic-groups/) | .01, .02 |
-| OCI-SEC.04 | [Vault and data encryption](security/OCI-SEC.04-vault-encryption/) | .01 |
-| OCI-SEC.05 | [Cloud Guard, security zones and vulnerability scanning](security/OCI-SEC.05-cloud-guard-posture/) | .01 |
-| OCI-SEC.06 | [Security operations: logging, alerting, SIEM feed](security/OCI-SEC.06-security-operations/) | .01, .02 |
-| OCI-SEC.07 | [Identity domains and privileged access](security/OCI-SEC.07-identity-domains-pam/) | .01 |
-| OCI-SEC.08 | [Zero Trust Packet Routing across hub and spoke](security/OCI-SEC.08-zero-trust-packet-routing/) | .02 |
-| OCI-SEC.09 | [Data classification, masking and retention](security/OCI-SEC.09-data-classification/) | .01 (+ .02, .04 for paid mode) |
-| OCI-SEC.10 | [Threat hunting and incident response](security/OCI-SEC.10-threat-hunting-ir/) | .01, .06 |
+| ID | Project | Needs | Report |
+|---|---|---|---|
+| OCI-SEC.01 | [Secure landing zone](security/OCI-SEC.01-secure-landing-zone/) | none | [interactive](https://jkayodeabusi.github.io/oci-network-security-labs/security/OCI-SEC.01-secure-landing-zone/architecture/solution-report.html) |
+| OCI-SEC.02 | [Hub-and-spoke network security (WAF, Bastion, NSGs)](security/OCI-SEC.02-hub-spoke-network-security/) | .01 | [interactive](https://jkayodeabusi.github.io/oci-network-security-labs/security/OCI-SEC.02-hub-spoke-network-security/architecture/solution-report.html) |
+| OCI-SEC.03 | [Federation, dynamic groups and network sources](security/OCI-SEC.03-federation-dynamic-groups/) | .01, .02 | [interactive](https://jkayodeabusi.github.io/oci-network-security-labs/security/OCI-SEC.03-federation-dynamic-groups/architecture/solution-report.html) |
+| OCI-SEC.04 | [Vault and data encryption](security/OCI-SEC.04-vault-encryption/) | .01 | [interactive](https://jkayodeabusi.github.io/oci-network-security-labs/security/OCI-SEC.04-vault-encryption/architecture/solution-report.html) |
+| OCI-SEC.05 | [Cloud Guard, security zones and vulnerability scanning](security/OCI-SEC.05-cloud-guard-posture/) | .01 | [interactive](https://jkayodeabusi.github.io/oci-network-security-labs/security/OCI-SEC.05-cloud-guard-posture/architecture/solution-report.html) |
+| OCI-SEC.06 | [Security operations: logging, alerting, SIEM feed](security/OCI-SEC.06-security-operations/) | .01, .02 | [interactive](https://jkayodeabusi.github.io/oci-network-security-labs/security/OCI-SEC.06-security-operations/architecture/solution-report.html) |
+| OCI-SEC.07 | [Identity domains and privileged access](security/OCI-SEC.07-identity-domains-pam/) | .01 | [interactive](https://jkayodeabusi.github.io/oci-network-security-labs/security/OCI-SEC.07-identity-domains-pam/architecture/solution-report.html) |
+| OCI-SEC.08 | [Zero Trust Packet Routing across hub and spoke](security/OCI-SEC.08-zero-trust-packet-routing/) | .02 | [interactive](https://jkayodeabusi.github.io/oci-network-security-labs/security/OCI-SEC.08-zero-trust-packet-routing/architecture/solution-report.html) |
+| OCI-SEC.09 | [Data classification, masking and retention](security/OCI-SEC.09-data-classification/) | .01 (+ .02, .04 for paid mode) | [interactive](https://jkayodeabusi.github.io/oci-network-security-labs/security/OCI-SEC.09-data-classification/architecture/solution-report.html) |
+| OCI-SEC.10 | [Threat hunting and incident response](security/OCI-SEC.10-threat-hunting-ir/) | .01, .06 | [interactive](https://jkayodeabusi.github.io/oci-network-security-labs/security/OCI-SEC.10-threat-hunting-ir/architecture/solution-report.html) |
 
 The two portfolios are independent. They use separate DRGs and reuse some of the same address ranges, so **don't connect them** ([docs/address-plan.md](docs/address-plan.md)). Because both need the Always Free Ampere A1 allowance, run one at a time, or move the second onto a paid shape ([COST.md](COST.md)).
 

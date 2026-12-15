@@ -15,6 +15,11 @@ At 02:37 an alert says a policy was changed by `john.smith` from an unknown IP. 
 - [scripts/contain-user.sh](scripts/contain-user.sh): deactivate the user, then delete API keys, auth tokens, customer secret keys, SMTP credentials, OAuth2 client credentials and DB credentials. **Dry run by default.**
 - [scripts/collect-evidence.sh](scripts/collect-evidence.sh): every audit event by one principal in a time window → JSON + SHA-256, ready for the evidence bucket.
 
+## Architecture
+
+- [Interactive report](https://jkayodeabusi.github.io/oci-network-security-labs/security/OCI-SEC.10-threat-hunting-ir/architecture/solution-report.html): drawing, paths, phases and a step-by-step journey
+- [Solution report](architecture/solution-report.md) and [diagram](architecture/diagram.md) (Markdown + Mermaid)
+
 ## Needs
 
 OCI-SEC.01 and OCI-SEC.06. OCI-SEC.06 Logging Analytics too, if you want the saved searches. The OCI CLI and `jq` for the scripts.

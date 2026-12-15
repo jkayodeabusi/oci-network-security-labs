@@ -24,6 +24,11 @@ Obattin holds HR data: names, national IDs, salaries, bank and card numbers. It 
 - [sql/01-seed.sql](sql/01-seed.sql): synthetic HR data. [sql/02-database-vault.sql](sql/02-database-vault.sql): a realm that blocks even ADMIN. [sql/03-rotate-admin.sql](sql/03-rotate-admin.sql).
 - Audit-bucket retention is switched on in **OCI-SEC.01** (`audit_retention_days = 365`). It's **not locked**.
 
+## Architecture
+
+- [Interactive report](https://jkayodeabusi.github.io/oci-network-security-labs/security/OCI-SEC.09-data-classification/architecture/solution-report.html): drawing, paths, phases and a step-by-step journey
+- [Solution report](architecture/solution-report.md) and [diagram](architecture/diagram.md) (Markdown + Mermaid)
+
 ## Needs
 
 OCI-SEC.01, plus OCI-SEC.02 (spoke db subnet) and OCI-SEC.04 (key) for paid mode. Your public IP for `client_cidrs` in free mode.

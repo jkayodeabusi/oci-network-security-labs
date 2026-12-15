@@ -23,6 +23,11 @@ Three layers of control on the same traffic:
    VTAP oci-net-app-vtap: app VNIC → oci-net-vtap-collector 10.0.1.20 (UDP 4789)   ← enable_vtap
 ```
 
+## Architecture
+
+- [Interactive report](https://jkayodeabusi.github.io/oci-network-security-labs/network/OCI-NET.04-firewall-zpr-vtap/architecture/solution-report.html): drawing, paths, phases and a step-by-step journey
+- [Solution report](architecture/solution-report.md) and [diagram](architecture/diagram.md) (Markdown + Mermaid)
+
 ## Needs
 
 - OCI-NET.01 and OCI-NET.03.

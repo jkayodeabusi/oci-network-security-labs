@@ -14,6 +14,11 @@ Obattin moves its customer portal from the data centre to OCI. The move has a te
 - [scripts/cutover-check.sh](scripts/cutover-check.sh): prints every gate's state and exits 0 for GO, 1 for NO-GO.
 - The DNS steps use OCI-NET.05's `www_ttl` and `www_override_ip` variables, so every DNS change is one `terraform apply`.
 
+## Architecture
+
+- [Interactive report](https://jkayodeabusi.github.io/oci-network-security-labs/network/OCI-NET.10-migration-cutover/architecture/solution-report.html): drawing, paths, phases and a step-by-step journey
+- [Solution report](architecture/solution-report.md) and [diagram](architecture/diagram.md) (Markdown + Mermaid)
+
 ## Needs
 
 OCI-NET.05 (the LB and the `www` record) and OCI-NET.09 (the `oci-net-alerts` topic).

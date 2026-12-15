@@ -9,6 +9,11 @@ When something can't connect, Obattin's on-call engineer needs evidence in minut
 - Optional (`enable_logging_analytics`): Logging Analytics onboarding, a log group `oci-net-flow-la`, and a connector that streams the flow logs into it.
 - [queries/](queries/): port-scan, lateral-movement and rejects-over-time searches in valid Logging Analytics syntax.
 
+## Architecture
+
+- [Interactive report](https://jkayodeabusi.github.io/oci-network-security-labs/network/OCI-NET.06-troubleshooting-flow-logs/architecture/solution-report.html): drawing, paths, phases and a step-by-step journey
+- [Solution report](architecture/solution-report.md) and [diagram](architecture/diagram.md) (Markdown + Mermaid)
+
 ## Needs
 
 OCI-NET.01, plus OCI-NET.04's three endpoints so the paths have real sources and destinations. Path Analyzer also works with bare IPs.

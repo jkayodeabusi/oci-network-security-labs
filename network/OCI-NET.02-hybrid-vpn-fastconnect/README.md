@@ -18,6 +18,11 @@ Obattin's data centre (192.168.0.0/16) needs a private path into OCI. That means
 - Each tunnel gets its own inside /30 from [docs/address-plan.md](../../docs/address-plan.md).
 - Optional: a FastConnect Partner private virtual circuit on the same DRG.
 
+## Architecture
+
+- [Interactive report](https://jkayodeabusi.github.io/oci-network-security-labs/network/OCI-NET.02-hybrid-vpn-fastconnect/architecture/solution-report.html): drawing, paths, phases and a step-by-step journey
+- [Solution report](architecture/solution-report.md) and [diagram](architecture/diagram.md) (Markdown + Mermaid)
+
 ## Needs
 
 - OCI-NET.01 (the DRG `oci-net-shared-drg`).

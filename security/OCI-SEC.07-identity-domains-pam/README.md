@@ -20,6 +20,11 @@ MFA enforcement, session settings and sign-on policies decide whether **anyone**
 | Quarterly access review evidence | [scripts/export-privileged-members.sh](scripts/export-privileged-members.sh), plus `terraform output privileged_members` |
 | Dormant admin report (no sign-in for 90 days) | [scripts/dormant-admins.sh](scripts/dormant-admins.sh) |
 
+## Architecture
+
+- [Interactive report](https://jkayodeabusi.github.io/oci-network-security-labs/security/OCI-SEC.07-identity-domains-pam/architecture/solution-report.html): drawing, paths, phases and a step-by-step journey
+- [Solution report](architecture/solution-report.md) and [diagram](architecture/diagram.md) (Markdown + Mermaid)
+
 ## Needs
 
 OCI-SEC.01 (groups). An identity domain admin for the console steps. The OCI CLI and `jq` for the scripts.

@@ -24,6 +24,11 @@ Then OCI-SEC.02, re-applied with `zpr_attributes = true`, labels:
 - the VCNs `oci-sec-tiers.vcn:hub` and `:spoke`
 - the endpoints `oci-sec-tiers.tier:web`, `:app` and `:db`, all in **enforce** mode.
 
+## Architecture
+
+- [Interactive report](https://jkayodeabusi.github.io/oci-network-security-labs/security/OCI-SEC.08-zero-trust-packet-routing/architecture/solution-report.html): drawing, paths, phases and a step-by-step journey
+- [Solution report](architecture/solution-report.md) and [diagram](architecture/diagram.md) (Markdown + Mermaid)
+
 ## Needs
 
 OCI-SEC.02, with its test endpoints. Home region. If OCI-NET.04 already enabled ZPR, set `enable_zpr_configuration = false`.

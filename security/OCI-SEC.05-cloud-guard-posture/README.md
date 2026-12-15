@@ -11,6 +11,11 @@ Obattin wants misconfigurations caught and fixed automatically, production that 
 - **Security zone** `oci-sec-workloads-zone` with Oracle's **Maximum Security** recipe. It denies public subnets, public buckets, public DB access, and storage without a vault key.
 - **Vulnerability Scanning**: recipe `oci-sec-host-scan` (port scan STANDARD, agent scan with CIS benchmark MEDIUM, weekly on Sunday), targets `oci-sec-scan-workloads` and `oci-sec-scan-sandbox`, and the 4 service statements.
 
+## Architecture
+
+- [Interactive report](https://jkayodeabusi.github.io/oci-network-security-labs/security/OCI-SEC.05-cloud-guard-posture/architecture/solution-report.html): drawing, paths, phases and a step-by-step journey
+- [Solution report](architecture/solution-report.md) and [diagram](architecture/diagram.md) (Markdown + Mermaid)
+
 ## Needs
 
 OCI-SEC.01. Run it in the home region, because Cloud Guard reports there.

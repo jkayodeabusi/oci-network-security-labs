@@ -18,6 +18,11 @@ Obattin's NOC wants to know about a broken tunnel or a dead backend before custo
 - Optional: hub flow logs, plus firewall logs if OCI-NET.04's firewall exists, streamed to Logging Analytics.
 - [scripts/run-path-tests.sh](scripts/run-path-tests.sh): re-runs every saved Path Analyzer test in a compartment. Run it from cron or a pipeline to get a daily "scheduled analysis" (review N24).
 
+## Architecture
+
+- [Interactive report](https://jkayodeabusi.github.io/oci-network-security-labs/network/OCI-NET.09-observability/architecture/solution-report.html): drawing, paths, phases and a step-by-step journey
+- [Solution report](architecture/solution-report.md) and [diagram](architecture/diagram.md) (Markdown + Mermaid)
+
 ## Needs
 
 OCI-NET.03 (hub subnet) and OCI-NET.06 (log group). The alarms watch whatever OCI-NET.02 and OCI-NET.05 created.

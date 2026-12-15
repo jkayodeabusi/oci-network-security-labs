@@ -20,6 +20,11 @@ Obattin's customer portal needs HTTPS only, TLS 1.2+ and sticky sessions. Its Or
         www → FAILOVER steering (primary LB IP, health-checked; secondary 192.0.2.10 placeholder)
 ```
 
+## Architecture
+
+- [Interactive report](https://jkayodeabusi.github.io/oci-network-security-labs/network/OCI-NET.05-app-delivery-dns/architecture/solution-report.html): drawing, paths, phases and a step-by-step journey
+- [Solution report](architecture/solution-report.md) and [diagram](architecture/diagram.md) (Markdown + Mermaid)
+
 ## Needs
 
 - OCI-NET.01. The backends are OCI-NET.04's endpoints, so deploy .04 first or change `backend_ips` and `db_backend_ips`.

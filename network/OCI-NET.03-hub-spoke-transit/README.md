@@ -31,6 +31,11 @@ A VCN route table attached to a DRG attachment can only send traffic to a **priv
 - This lab: a small Always Free A1 VM.
 - OCI-NET.04: the Network Firewall at 10.100.0.20.
 
+## Architecture
+
+- [Interactive report](https://jkayodeabusi.github.io/oci-network-security-labs/network/OCI-NET.03-hub-spoke-transit/architecture/solution-report.html): drawing, paths, phases and a step-by-step journey
+- [Solution report](architecture/solution-report.md) and [diagram](architecture/diagram.md) (Markdown + Mermaid)
+
 ## Needs
 
 - OCI-NET.01 (the DRG).

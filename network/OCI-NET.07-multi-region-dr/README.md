@@ -14,6 +14,11 @@ If London fails, Obattin runs from Frankfurt. This project builds a DR hub and p
    from-rpc table: 10.20/16, 10.21/16 → hub-attach (inspection first)
 ```
 
+## Architecture
+
+- [Interactive report](https://jkayodeabusi.github.io/oci-network-security-labs/network/OCI-NET.07-multi-region-dr/architecture/solution-report.html): drawing, paths, phases and a step-by-step journey
+- [Solution report](architecture/solution-report.md) and [diagram](architecture/diagram.md) (Markdown + Mermaid)
+
 ## Needs
 
 - OCI-NET.01 and OCI-NET.03.

@@ -30,6 +30,11 @@ Obattin Inc. needs a production network and a non-production network that can't 
 - Explicit security lists that carry only ICMP. The default list of a new VCN allows SSH from 0.0.0.0/0 (review X6). A broad "all from 10.0.0.0/8" list rule would also cancel the NSG tiers, because lists and NSGs are a union.
 - A DRG route table `oci-net-drg-rt-isolated-vcns` for both VCN attachments. It imports routes only from IPSec tunnels and FastConnect, so prod and non-prod learn on-prem and never each other.
 
+## Architecture
+
+- [Interactive report](https://jkayodeabusi.github.io/oci-network-security-labs/network/OCI-NET.01-vcn-foundation/architecture/solution-report.html): drawing, paths, phases and a step-by-step journey
+- [Solution report](architecture/solution-report.md) and [diagram](architecture/diagram.md) (Markdown + Mermaid)
+
 ## Needs
 
 - An OCI tenancy and a compartment you can manage networking in.

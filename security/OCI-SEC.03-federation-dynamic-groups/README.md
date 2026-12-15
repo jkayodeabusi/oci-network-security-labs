@@ -17,6 +17,11 @@ Three identity problems:
 | Network source `oci-sec-corp-network`: corporate egress ranges plus the hub VCN | ✓ | 3.3 |
 | Group `oci-sec-api-operators` whose rights apply **only** from that network source | ✓ | 3.3 |
 
+## Architecture
+
+- [Interactive report](https://jkayodeabusi.github.io/oci-network-security-labs/security/OCI-SEC.03-federation-dynamic-groups/architecture/solution-report.html): drawing, paths, phases and a step-by-step journey
+- [Solution report](architecture/solution-report.md) and [diagram](architecture/diagram.md) (Markdown + Mermaid)
+
 ## Needs
 
 - OCI-SEC.01, and OCI-SEC.02 (the hub VCN for the network source's virtual list).

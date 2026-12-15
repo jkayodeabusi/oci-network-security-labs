@@ -15,6 +15,11 @@ Obattin's auditors want Object Storage and the database reachable only from insi
    NSG oci-net-prod-nsg-endpoints: 443 + DNS 53 from 10.0.0.0/16
 ```
 
+## Architecture
+
+- [Interactive report](https://jkayodeabusi.github.io/oci-network-security-labs/network/OCI-NET.08-private-endpoints-dns/architecture/solution-report.html): drawing, paths, phases and a step-by-step journey
+- [Solution report](architecture/solution-report.md) and [diagram](architecture/diagram.md) (Markdown + Mermaid)
+
 ## Needs
 
 - OCI-NET.01 and OCI-NET.05 (the private view and the `internal.example.com` zone).

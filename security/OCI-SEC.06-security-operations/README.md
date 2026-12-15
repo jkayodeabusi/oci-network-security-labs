@@ -25,6 +25,11 @@ Obattin's SOC needs four things:
 - Connector `oci-sec-root-write-alerts`: `_Audit` (root only) → POST/PUT/PATCH/DELETE → topic.
 - Optional: Logging Analytics log group `oci-sec-soc`, fed with all audit and flow logs, plus [queries/](queries/).
 
+## Architecture
+
+- [Interactive report](https://jkayodeabusi.github.io/oci-network-security-labs/security/OCI-SEC.06-security-operations/architecture/solution-report.html): drawing, paths, phases and a step-by-step journey
+- [Solution report](architecture/solution-report.md) and [diagram](architecture/diagram.md) (Markdown + Mermaid)
+
 ## Needs
 
 OCI-SEC.01 (bucket, compartments) and OCI-SEC.02 (spoke VCN).

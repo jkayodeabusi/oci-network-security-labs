@@ -18,6 +18,11 @@ Before anything else exists, Obattin needs compartment boundaries that make leas
         lifecycle: archive at 90 days, delete at 365
 ```
 
+## Architecture
+
+- [Interactive report](https://jkayodeabusi.github.io/oci-network-security-labs/security/OCI-SEC.01-secure-landing-zone/architecture/solution-report.html): drawing, paths, phases and a step-by-step journey
+- [Solution report](architecture/solution-report.md) and [diagram](architecture/diagram.md) (Markdown + Mermaid)
+
 ## Needs
 
 - A tenancy admin to run this once. Groups, policies, tags and compartments are IAM objects, created in the **home region** (`home_region`).
