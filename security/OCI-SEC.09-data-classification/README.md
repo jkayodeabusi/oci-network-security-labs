@@ -28,6 +28,7 @@ Obattin holds HR data: names, national IDs, salaries, bank and card numbers. It 
 
 - [Interactive report](https://jkayodeabusi.github.io/oci-network-security-labs/security/OCI-SEC.09-data-classification/architecture/solution-report.html): drawing, paths, phases and a step-by-step journey
 - [Solution report](architecture/solution-report.md) and [diagram](architecture/diagram.md) (Markdown + Mermaid)
+- [ADR-001: Two modes: Always Free for learning, private paid for production](architecture/adr-001-free-and-paid-modes.md) and [threat notes](architecture/threat-notes.md)
 
 ## Needs
 

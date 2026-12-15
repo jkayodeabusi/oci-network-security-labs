@@ -34,6 +34,7 @@ Obattin Inc. needs a production network and a non-production network that can't 
 
 - [Interactive report](https://jkayodeabusi.github.io/oci-network-security-labs/network/OCI-NET.01-vcn-foundation/architecture/solution-report.html): drawing, paths, phases and a step-by-step journey
 - [Solution report](architecture/solution-report.md) and [diagram](architecture/diagram.md) (Markdown + Mermaid)
+- [ADR-001: NSGs for the tiers, security lists only as a narrow baseline](architecture/adr-001-nsgs-for-tiers.md) and [threat notes](architecture/threat-notes.md)
 
 ## Needs
 

@@ -5,7 +5,7 @@ There are two Oracle Cloud Infrastructure portfolios of ten projects each: **net
 - **Terraform** that builds the end state.
 - A **console click-through guide** that reaches the same state by hand.
 - A **README** with the case, the build, a *Prove it* checklist and the clean-up.
-- An **architecture report** in `architecture/`: an interactive page with the drawing (Oracle's official icons), paths, build phases and a step-by-step journey, plus the same content in Markdown with a Mermaid diagram. All 20 are listed at [https://jkayodeabusi.github.io/oci-network-security-labs/](https://jkayodeabusi.github.io/oci-network-security-labs/).
+- An **architecture report** in `architecture/`: an interactive page with the drawing (Oracle's official icons), paths, build phases and a step-by-step journey, plus the same content in Markdown with a Mermaid diagram, a STRIDE threat-notes table and one ADR for the project's key design decision. All 20 are listed at [https://jkayodeabusi.github.io/oci-network-security-labs/](https://jkayodeabusi.github.io/oci-network-security-labs/).
 
 The projects started as two console-only portfolio documents. Before anything was built, every step was checked against Oracle's documentation and the OCI Terraform provider's schema. Steps that would fail, give the wrong result without an error, or cost a lot or be impossible to undo were fixed. Each fix is marked **Fixed:** in the guides. The full list, with reasons, is in [docs/source-review.md](docs/source-review.md).
 

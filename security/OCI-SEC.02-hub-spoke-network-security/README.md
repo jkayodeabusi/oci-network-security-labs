@@ -24,6 +24,7 @@ Obattin's internet-facing web tier sits in a hub DMZ behind a WAF. Its app and d
 
 - [Interactive report](https://jkayodeabusi.github.io/oci-network-security-labs/security/OCI-SEC.02-hub-spoke-network-security/architecture/solution-report.html): drawing, paths, phases and a step-by-step journey
 - [Solution report](architecture/solution-report.md) and [diagram](architecture/diagram.md) (Markdown + Mermaid)
+- [ADR-001: OCI Bastion as the only admin path](architecture/adr-001-bastion-only-admin.md) and [threat notes](architecture/threat-notes.md)
 
 ## Needs
 

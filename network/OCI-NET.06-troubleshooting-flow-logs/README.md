@@ -13,6 +13,7 @@ When something can't connect, Obattin's on-call engineer needs evidence in minut
 
 - [Interactive report](https://jkayodeabusi.github.io/oci-network-security-labs/network/OCI-NET.06-troubleshooting-flow-logs/architecture/solution-report.html): drawing, paths, phases and a step-by-step journey
 - [Solution report](architecture/solution-report.md) and [diagram](architecture/diagram.md) (Markdown + Mermaid)
+- [ADR-001: Path Analyzer and flow logs together, Logging Analytics optional](architecture/adr-001-config-plus-traffic-evidence.md) and [threat notes](architecture/threat-notes.md)
 
 ## Needs
 

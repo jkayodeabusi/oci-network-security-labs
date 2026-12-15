@@ -14,6 +14,7 @@ Obattin's regulators want customer data encrypted with keys the company controls
 
 - [Interactive report](https://jkayodeabusi.github.io/oci-network-security-labs/security/OCI-SEC.04-vault-encryption/architecture/solution-report.html): drawing, paths, phases and a step-by-step journey
 - [Solution report](architecture/solution-report.md) and [diagram](architecture/diagram.md) (Markdown + Mermaid)
+- [ADR-001: A DEFAULT vault with HSM keys, not a dedicated vault](architecture/adr-001-default-vault-hsm-keys.md) and [threat notes](architecture/threat-notes.md)
 
 ## Needs
 

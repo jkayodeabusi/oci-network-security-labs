@@ -21,6 +21,7 @@ Three identity problems:
 
 - [Interactive report](https://jkayodeabusi.github.io/oci-network-security-labs/security/OCI-SEC.03-federation-dynamic-groups/architecture/solution-report.html): drawing, paths, phases and a step-by-step journey
 - [Solution report](architecture/solution-report.md) and [diagram](architecture/diagram.md) (Markdown + Mermaid)
+- [ADR-001: Instance principals with name-scoped policies, not API keys](architecture/adr-001-instance-principals.md) and [threat notes](architecture/threat-notes.md)
 
 ## Needs
 

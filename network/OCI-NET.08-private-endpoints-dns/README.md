@@ -19,6 +19,7 @@ Obattin's auditors want Object Storage and the database reachable only from insi
 
 - [Interactive report](https://jkayodeabusi.github.io/oci-network-security-labs/network/OCI-NET.08-private-endpoints-dns/architecture/solution-report.html): drawing, paths, phases and a step-by-step journey
 - [Solution report](architecture/solution-report.md) and [diagram](architecture/diagram.md) (Markdown + Mermaid)
+- [ADR-001: An Object Storage private endpoint, not only the service gateway](architecture/adr-001-private-endpoint-vs-sgw.md) and [threat notes](architecture/threat-notes.md)
 
 ## Needs
 

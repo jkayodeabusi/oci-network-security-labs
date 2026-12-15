@@ -18,6 +18,7 @@ If London fails, Obattin runs from Frankfurt. This project builds a DR hub and p
 
 - [Interactive report](https://jkayodeabusi.github.io/oci-network-security-labs/network/OCI-NET.07-multi-region-dr/architecture/solution-report.html): drawing, paths, phases and a step-by-step journey
 - [Solution report](architecture/solution-report.md) and [diagram](architecture/diagram.md) (Markdown + Mermaid)
+- [ADR-001: Remote peering through the primary hub, not direct to the spokes](architecture/adr-001-rpc-through-hub.md) and [threat notes](architecture/threat-notes.md)
 
 ## Needs
 

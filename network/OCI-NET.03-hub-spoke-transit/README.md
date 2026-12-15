@@ -35,6 +35,7 @@ A VCN route table attached to a DRG attachment can only send traffic to a **priv
 
 - [Interactive report](https://jkayodeabusi.github.io/oci-network-security-labs/network/OCI-NET.03-hub-spoke-transit/architecture/solution-report.html): drawing, paths, phases and a step-by-step journey
 - [Solution report](architecture/solution-report.md) and [diagram](architecture/diagram.md) (Markdown + Mermaid)
+- [ADR-001: A private-IP next hop in the hub instead of a NAT gateway target](architecture/adr-001-private-ip-next-hop.md) and [threat notes](architecture/threat-notes.md)
 
 ## Needs
 

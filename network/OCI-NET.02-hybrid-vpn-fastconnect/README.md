@@ -22,6 +22,7 @@ Obattin's data centre (192.168.0.0/16) needs a private path into OCI. That means
 
 - [Interactive report](https://jkayodeabusi.github.io/oci-network-security-labs/network/OCI-NET.02-hybrid-vpn-fastconnect/architecture/solution-report.html): drawing, paths, phases and a step-by-step journey
 - [Solution report](architecture/solution-report.md) and [diagram](architecture/diagram.md) (Markdown + Mermaid)
+- [ADR-001: Site-to-Site VPN now, FastConnect behind a switch](architecture/adr-001-vpn-now-fastconnect-later.md) and [threat notes](architecture/threat-notes.md)
 
 ## Needs
 

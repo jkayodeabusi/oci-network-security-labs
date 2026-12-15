@@ -22,6 +22,7 @@ Before anything else exists, Obattin needs compartment boundaries that make leas
 
 - [Interactive report](https://jkayodeabusi.github.io/oci-network-security-labs/security/OCI-SEC.01-secure-landing-zone/architecture/solution-report.html): drawing, paths, phases and a step-by-step journey
 - [Solution report](architecture/solution-report.md) and [diagram](architecture/diagram.md) (Markdown + Mermaid)
+- [ADR-001: Four sibling compartments instead of a nested chain](architecture/adr-001-sibling-compartments.md) and [threat notes](architecture/threat-notes.md)
 
 ## Needs
 

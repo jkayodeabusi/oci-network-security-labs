@@ -24,6 +24,7 @@ Obattin's customer portal needs HTTPS only, TLS 1.2+ and sticky sessions. Its Or
 
 - [Interactive report](https://jkayodeabusi.github.io/oci-network-security-labs/network/OCI-NET.05-app-delivery-dns/architecture/solution-report.html): drawing, paths, phases and a step-by-step journey
 - [Solution report](architecture/solution-report.md) and [diagram](architecture/diagram.md) (Markdown + Mermaid)
+- [ADR-001: A private NLB with source IP preservation in front of the database](architecture/adr-001-nlb-preserve-source.md) and [threat notes](architecture/threat-notes.md)
 
 ## Needs
 

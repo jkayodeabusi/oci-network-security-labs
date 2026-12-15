@@ -22,6 +22,7 @@ Obattin's NOC wants to know about a broken tunnel or a dead backend before custo
 
 - [Interactive report](https://jkayodeabusi.github.io/oci-network-security-labs/network/OCI-NET.09-observability/architecture/solution-report.html): drawing, paths, phases and a step-by-step journey
 - [Solution report](architecture/solution-report.md) and [diagram](architecture/diagram.md) (Markdown + Mermaid)
+- [ADR-001: Metric alarms for health, scripted re-runs for configuration](architecture/adr-001-metric-alarms-and-scripted-checks.md) and [threat notes](architecture/threat-notes.md)
 
 ## Needs
 

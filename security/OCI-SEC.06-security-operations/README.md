@@ -29,6 +29,7 @@ Obattin's SOC needs four things:
 
 - [Interactive report](https://jkayodeabusi.github.io/oci-network-security-labs/security/OCI-SEC.06-security-operations/architecture/solution-report.html): drawing, paths, phases and a step-by-step journey
 - [Solution report](architecture/solution-report.md) and [diagram](architecture/diagram.md) (Markdown + Mermaid)
+- [ADR-001: Events rules for named changes, a connector for root writes](architecture/adr-001-events-plus-connector.md) and [threat notes](architecture/threat-notes.md)
 
 ## Needs
 

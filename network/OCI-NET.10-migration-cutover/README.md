@@ -18,6 +18,7 @@ Obattin moves its customer portal from the data centre to OCI. The move has a te
 
 - [Interactive report](https://jkayodeabusi.github.io/oci-network-security-labs/network/OCI-NET.10-migration-cutover/architecture/solution-report.html): drawing, paths, phases and a step-by-step journey
 - [Solution report](architecture/solution-report.md) and [diagram](architecture/diagram.md) (Markdown + Mermaid)
+- [ADR-001: A one-variable DNS switch, gated by alarms](architecture/adr-001-dns-switch-with-gates.md) and [threat notes](architecture/threat-notes.md)
 
 ## Needs
 

@@ -19,6 +19,7 @@ At 02:37 an alert says a policy was changed by `john.smith` from an unknown IP. 
 
 - [Interactive report](https://jkayodeabusi.github.io/oci-network-security-labs/security/OCI-SEC.10-threat-hunting-ir/architecture/solution-report.html): drawing, paths, phases and a step-by-step journey
 - [Solution report](architecture/solution-report.md) and [diagram](architecture/diagram.md) (Markdown + Mermaid)
+- [ADR-001: Response scripts that work without Logging Analytics](architecture/adr-001-scripts-without-la.md) and [threat notes](architecture/threat-notes.md)
 
 ## Needs
 

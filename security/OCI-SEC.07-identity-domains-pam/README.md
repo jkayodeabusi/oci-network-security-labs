@@ -24,6 +24,7 @@ MFA enforcement, session settings and sign-on policies decide whether **anyone**
 
 - [Interactive report](https://jkayodeabusi.github.io/oci-network-security-labs/security/OCI-SEC.07-identity-domains-pam/architecture/solution-report.html): drawing, paths, phases and a step-by-step journey
 - [Solution report](architecture/solution-report.md) and [diagram](architecture/diagram.md) (Markdown + Mermaid)
+- [ADR-001: Sign-on settings by hand, Terraform read-only](architecture/adr-001-console-for-sign-on.md) and [threat notes](architecture/threat-notes.md)
 
 ## Needs
 

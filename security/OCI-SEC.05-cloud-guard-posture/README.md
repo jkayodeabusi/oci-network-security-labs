@@ -15,6 +15,7 @@ Obattin wants misconfigurations caught and fixed automatically, production that 
 
 - [Interactive report](https://jkayodeabusi.github.io/oci-network-security-labs/security/OCI-SEC.05-cloud-guard-posture/architecture/solution-report.html): drawing, paths, phases and a step-by-step journey
 - [Solution report](architecture/solution-report.md) and [diagram](architecture/diagram.md) (Markdown + Mermaid)
+- [ADR-001: Auto-remediation in the sandbox, prevention in workloads](architecture/adr-001-autoaction-in-sandbox-only.md) and [threat notes](architecture/threat-notes.md)
 
 ## Needs
 

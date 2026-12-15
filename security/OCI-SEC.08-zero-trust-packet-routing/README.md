@@ -28,6 +28,7 @@ Then OCI-SEC.02, re-applied with `zpr_attributes = true`, labels:
 
 - [Interactive report](https://jkayodeabusi.github.io/oci-network-security-labs/security/OCI-SEC.08-zero-trust-packet-routing/architecture/solution-report.html): drawing, paths, phases and a step-by-step journey
 - [Solution report](architecture/solution-report.md) and [diagram](architecture/diagram.md) (Markdown + Mermaid)
+- [ADR-001: Allow-only ZPR policies, no explicit deny](architecture/adr-001-allow-only-no-deny.md) and [threat notes](architecture/threat-notes.md)
 
 ## Needs
 

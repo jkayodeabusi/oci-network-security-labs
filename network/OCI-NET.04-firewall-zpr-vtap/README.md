@@ -27,6 +27,7 @@ Three layers of control on the same traffic:
 
 - [Interactive report](https://jkayodeabusi.github.io/oci-network-security-labs/network/OCI-NET.04-firewall-zpr-vtap/architecture/solution-report.html): drawing, paths, phases and a step-by-step journey
 - [Solution report](architecture/solution-report.md) and [diagram](architecture/diagram.md) (Markdown + Mermaid)
+- [ADR-001: ZPR as a second layer on top of NSGs, not a replacement](architecture/adr-001-zpr-with-nsgs.md) and [threat notes](architecture/threat-notes.md)
 
 ## Needs
 

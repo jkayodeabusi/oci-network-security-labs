@@ -104,4 +104,4 @@ These come from the README's *Prove it* section. They haven't been run against a
 
 ---
 
-Build it: [README](../README.md) · [console guide](../console-guide.md) · [Terraform](../terraform/). Fixes to the source document: [docs/source-review.md](../../../docs/source-review.md).
+Why it's built this way: [ADR-001](adr-001-scripts-without-la.md) · [threat notes](threat-notes.md). Build it: [README](../README.md) · [console guide](../console-guide.md) · [Terraform](../terraform/). Fixes to the source document: [docs/source-review.md](../../../docs/source-review.md).
