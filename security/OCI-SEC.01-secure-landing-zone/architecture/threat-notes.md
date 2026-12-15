@@ -2,7 +2,7 @@
 
 A short STRIDE pass on the landing zone: the boundaries every later project relies on. Nothing here has been tested against a live tenancy yet.
 
-| Threat | Example at Obattin | Control in this lab | Left for later |
+| Threat | Example at AgbabuLLC | Control in this lab | Left for later |
 |---|---|---|---|
 | **Elevation of privilege:** grants cascade | A security-admin grant on a parent compartment covers network, workloads and sandbox | Four sibling compartments; each group's policy names one compartment by OCID (review S1) | Conditions on sensitive verbs (OCI-SEC.03) |
 | **Elevation of privilege:** standing admins | An admin account phished months after its owner changed role | Five groups with 0 members; break-glass empty | MFA, short sessions and access reviews (OCI-SEC.07) |

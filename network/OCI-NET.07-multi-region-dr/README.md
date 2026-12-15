@@ -1,6 +1,6 @@
 # OCI-NET.07 · Multi-region disaster recovery network
 
-If London fails, Obattin runs from Frankfurt. This project builds a DR hub and peers the two DRGs with a Remote Peering Connection. Traffic between regions still crosses the primary hub's inspection point.
+If London fails, AgbabuLLC runs from Frankfurt. This project builds a DR hub and peers the two DRGs with a Remote Peering Connection. Traffic between regions still crosses the primary hub's inspection point.
 
 ## What you build
 

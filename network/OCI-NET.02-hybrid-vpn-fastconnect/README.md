@@ -1,6 +1,6 @@
 # OCI-NET.02 · Hybrid connectivity: Site-to-Site VPN and FastConnect
 
-Obattin's data centre (192.168.0.0/16) needs a private path into OCI. That means two IPSec tunnels with BGP now, and a FastConnect circuit later as the primary path.
+AgbabuLLC's data centre (192.168.0.0/16) needs a private path into OCI. That means two IPSec tunnels with BGP now, and a FastConnect circuit later as the primary path.
 
 ## What you build
 

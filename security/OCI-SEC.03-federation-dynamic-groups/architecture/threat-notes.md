@@ -2,7 +2,7 @@
 
 A short STRIDE pass on identity: who and what can call OCI APIs, and from where. Nothing here has been tested against a live tenancy yet.
 
-| Threat | Example at Obattin | Control in this lab | Left for later |
+| Threat | Example at AgbabuLLC | Control in this lab | Left for later |
 |---|---|---|---|
 | **Spoofing:** local passwords phished | Staff reuse an OCI password elsewhere | Federation with Keycloak; JIT users mapped to groups | MFA in the IdP and in the domain (OCI-SEC.07) |
 | **Information disclosure:** API keys on disk | ~/.oci copied off a server | Instance principals via oci-sec-workload-instances; no keys | Workload identity for containers |

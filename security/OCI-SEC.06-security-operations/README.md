@@ -1,6 +1,6 @@
 # OCI-SEC.06 · Security operations: logging, alerting, SIEM feed
 
-Obattin's SOC needs four things:
+AgbabuLLC's SOC needs four things:
 
 1. Network flow evidence.
 2. An archive outside the logging service.

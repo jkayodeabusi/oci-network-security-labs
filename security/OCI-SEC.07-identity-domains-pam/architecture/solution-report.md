@@ -6,8 +6,8 @@
 
 | | |
 |---|---|
-| **Company** | Obattin Inc. (fictional) |
-| **The problem** | Obattin's auditors asked: does every human use MFA, do admin sessions expire quickly, and can you prove who holds admin rights and that nobody has a dormant admin account? |
+| **Company** | AgbabuLLC (fictional) |
+| **The problem** | AgbabuLLC's auditors asked: does every human use MFA, do admin sessions expire quickly, and can you prove who holds admin rights and that nobody has a dormant admin account? |
 | **What must stay true** | MFA for every admin; console sessions 60 min; 15-minute re-auth for admin groups; break-glass has no members; dormant admins listed. |
 | **Portfolio** | Security · project 7 of 10 |
 

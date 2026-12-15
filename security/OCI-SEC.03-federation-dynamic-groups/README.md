@@ -2,7 +2,7 @@
 
 Three identity problems:
 
-1. Obattin's staff should sign in with the corporate IdP (Keycloak), not local OCI passwords.
+1. AgbabuLLC's staff should sign in with the corporate IdP (Keycloak), not local OCI passwords.
 2. Servers and functions need API access without API keys on disk.
 3. Automation accounts should work only from the corporate network.
 

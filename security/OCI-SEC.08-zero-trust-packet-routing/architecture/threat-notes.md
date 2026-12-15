@@ -2,7 +2,7 @@
 
 A short STRIDE pass on Zero Trust Packet Routing across hub and spoke. Nothing here has been tested against a live tenancy yet.
 
-| Threat | Example at Obattin | Control in this lab | Left for later |
+| Threat | Example at AgbabuLLC | Control in this lab | Left for later |
 |---|---|---|---|
 | **Elevation of privilege:** NSG opened by mistake | db NSG admits the DMZ on 1521 | No ZPR statement for web → db; enforce mode drops it | — |
 | **Elevation of privilege:** cross-VCN movement | web in the hub reaches db in the spoke | Policies name tier and VCN attributes | — |

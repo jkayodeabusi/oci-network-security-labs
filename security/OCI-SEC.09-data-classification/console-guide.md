@@ -41,7 +41,7 @@ Source step numbers are in brackets. **Fixed:** marks a change from the source d
 
 **Data discovery → Create sensitive data model** `oci-sec-hr-sdm`:
 
-- Target `oci-sec-adb-target`, schema **OBATTIN_HR**.
+- Target `oci-sec-adb-target`, schema **AGBABULLC_HR**.
 - Sensitive types: **all**.
 - **Collect, display and store sample data**: **off**. Real values shouldn't be copied into Data Safe.
 - Run it, review the results, and accept the columns.

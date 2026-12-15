@@ -6,8 +6,8 @@
 
 | | |
 |---|---|
-| **Company** | Obattin Inc. (fictional) |
-| **The problem** | Obattin moves its customer portal from the data centre to OCI with a temporary sync tunnel, a parallel run, a DNS switch with a one-apply rollback, and go/no-go gates a script can check. |
+| **Company** | AgbabuLLC (fictional) |
+| **The problem** | AgbabuLLC moves its customer portal from the data centre to OCI with a temporary sync tunnel, a parallel run, a DNS switch with a one-apply rollback, and go/no-go gates a script can check. |
 | **What must stay true** | DNS changes are one terraform apply each way; cutover happens only on GO; temporary resources are tagged and removed by their date. |
 | **Portfolio** | Network · project 10 of 10 |
 
@@ -15,7 +15,7 @@
 
 ## 1. The business scenario
 
-Cutover night is where migrations fail. Obattin's plan: lower the TTL a week ahead, keep a temporary IPSec tunnel for data sync and a parallel run, point www at on-prem explicitly the day before, then switch with one variable. Four alarms are the gates, and a script turns their state into GO or NO-GO. If any gate fires after the switch, the rollback is the same variable set back.
+Cutover night is where migrations fail. AgbabuLLC's plan: lower the TTL a week ahead, keep a temporary IPSec tunnel for data sync and a parallel run, point www at on-prem explicitly the day before, then switch with one variable. Four alarms are the gates, and a script turns their state into GO or NO-GO. If any gate fires after the switch, the rollback is the same variable set back.
 
 ## 2. The journey, step by step
 

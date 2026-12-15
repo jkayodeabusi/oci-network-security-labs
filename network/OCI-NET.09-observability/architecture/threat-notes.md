@@ -2,7 +2,7 @@
 
 Threat notes for observability: what can be missed, and what alerts can't do. Nothing here has been tested against a live tenancy yet.
 
-| Threat | Example at Obattin | Control in this lab | Left for later |
+| Threat | Example at AgbabuLLC | Control in this lab | Left for later |
 |---|---|---|---|
 | **Denial of service:** silent outage | A tunnel goes down at night | TunnelState alarm with a 5-minute trigger delay, email to the NOC | Paging integration |
 | **Denial of service:** dead backends | App backends fail behind the LB | Unhealthy-backend and 5xx alarms on LB and NLB | Synthetic user checks |

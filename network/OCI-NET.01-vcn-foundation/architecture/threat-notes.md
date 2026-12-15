@@ -2,7 +2,7 @@
 
 A short STRIDE pass on the VCN foundation: what the segmentation stops, and what it leaves to later projects. Nothing here has been tested against a live tenancy yet.
 
-| Threat | Example at Obattin | Control in this lab | Left for later |
+| Threat | Example at AgbabuLLC | Control in this lab | Left for later |
 |---|---|---|---|
 | **Information disclosure:** a tier reached from the wrong tier | A compromised web server connects straight to the database on 1521 | NSG db admits 1521 only from NSG app; the db subnet uses the isolated route table (no internet, no NAT) | ZPR as a second, identity-based layer (OCI-NET.04) |
 | **Information disclosure:** prod reached from non-prod | A test box in non-prod scans the prod VCN through the shared DRG | Both VCN attachments use the isolated-vcns DRG table, which imports on-prem routes only, so prod and non-prod have no route to each other | Transit inspection in a hub (OCI-NET.03) |

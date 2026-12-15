@@ -1,6 +1,6 @@
 # OCI-NET.05 · Application delivery and DNS
 
-Obattin's customer portal needs HTTPS only, TLS 1.2+ and sticky sessions. Its Oracle database needs a stable private address that keeps client IPs. The company also wants internal names that never leak to the internet, and a public name that fails over to the DR region.
+AgbabuLLC's customer portal needs HTTPS only, TLS 1.2+ and sticky sessions. Its Oracle database needs a stable private address that keeps client IPs. The company also wants internal names that never leak to the internet, and a public name that fails over to the DR region.
 
 ## What you build
 

@@ -6,8 +6,8 @@
 
 | | |
 |---|---|
-| **Company** | Obattin Inc. (fictional) |
-| **The problem** | At 02:37 an alert says a policy was changed by john.smith from an unknown IP. Obattin's responders need hunting queries, containment that removes every credential type, evidence collection, and somewhere to keep evidence unchanged. |
+| **Company** | AgbabuLLC (fictional) |
+| **The problem** | At 02:37 an alert says a policy was changed by john.smith from an unknown IP. AgbabuLLC's responders need hunting queries, containment that removes every credential type, evidence collection, and somewhere to keep evidence unchanged. |
 | **What must stay true** | Containment is a dry run first; evidence is JSON + SHA-256; the evidence bucket has a 7-year retention rule (not locked). |
 | **Portfolio** | Security · project 10 of 10 |
 

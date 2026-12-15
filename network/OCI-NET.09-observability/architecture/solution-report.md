@@ -6,8 +6,8 @@
 
 | | |
 |---|---|
-| **Company** | Obattin Inc. (fictional) |
-| **The problem** | Obattin's NOC wants to know about a broken tunnel or a dead backend before customers do, and a scheduled way to prove the important paths still work. |
+| **Company** | AgbabuLLC (fictional) |
+| **The problem** | AgbabuLLC's NOC wants to know about a broken tunnel or a dead backend before customers do, and a scheduled way to prove the important paths still work. |
 | **What must stay true** | Tunnel down, unhealthy backends and 5xx spikes page the NOC within minutes; every saved path test is re-run on a schedule. |
 | **Portfolio** | Network · project 9 of 10 |
 

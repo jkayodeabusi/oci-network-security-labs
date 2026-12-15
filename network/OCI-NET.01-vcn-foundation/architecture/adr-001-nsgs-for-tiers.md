@@ -3,7 +3,7 @@
 **Status:** accepted · **Project:** OCI-NET.01 · **Date:** 2026-12-15
 
 ## Context
-Obattin's three prod tiers must each talk only to the next. OCI offers two firewalls on a VNIC: security lists (per subnet) and network security groups (per VNIC). Both are evaluated together, and a packet is allowed if **either** allows it.
+AgbabuLLC's three prod tiers must each talk only to the next. OCI offers two firewalls on a VNIC: security lists (per subnet) and network security groups (per VNIC). Both are evaluated together, and a packet is allowed if **either** allows it.
 
 ## Options
 |  | A. Security lists per subnet | B. NSGs per tier (chosen) |

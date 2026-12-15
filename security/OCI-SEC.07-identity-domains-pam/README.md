@@ -1,6 +1,6 @@
 # OCI-SEC.07 · Identity domains and privileged access
 
-Obattin's auditors asked three questions:
+AgbabuLLC's auditors asked three questions:
 
 1. Does every human use MFA?
 2. Do admin sessions expire quickly?

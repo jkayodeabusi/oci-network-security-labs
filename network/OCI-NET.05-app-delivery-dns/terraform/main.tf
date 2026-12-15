@@ -153,7 +153,7 @@ resource "tls_self_signed_cert" "lb" {
   dns_names             = ["www.${var.public_zone_name}"]
   subject {
     common_name  = "www.${var.public_zone_name}"
-    organization = "Obattin Inc. (lab)"
+    organization = "AgbabuLLC (lab)"
   }
 }
 

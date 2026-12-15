@@ -6,8 +6,8 @@
 
 | | |
 |---|---|
-| **Company** | Obattin Inc. (fictional) |
-| **The problem** | Obattin's data centre (192.168.0.0/16) needs a private path into OCI: two IPSec tunnels with BGP now, and FastConnect later as the primary path. |
+| **Company** | AgbabuLLC (fictional) |
+| **The problem** | AgbabuLLC's data centre (192.168.0.0/16) needs a private path into OCI: two IPSec tunnels with BGP now, and FastConnect later as the primary path. |
 | **What must stay true** | On-prem traffic reaches only the app tier on 8080; one tunnel can fail without an outage; secrets never land in git. |
 | **Portfolio** | Network · project 2 of 10 |
 
@@ -15,7 +15,7 @@
 
 ## 1. The business scenario
 
-Obattin keeps its ERP and its users on-premises for now. The portal's app tier in OCI needs to call the ERP, and on-prem staff need the portal's admin API. The link has to survive a tunnel or headend failure, and the design must leave room for a FastConnect circuit to become the primary path later without re-addressing anything.
+AgbabuLLC keeps its ERP and its users on-premises for now. The portal's app tier in OCI needs to call the ERP, and on-prem staff need the portal's admin API. The link has to survive a tunnel or headend failure, and the design must leave room for a FastConnect circuit to become the primary path later without re-addressing anything.
 
 ## 2. The journey, step by step
 
@@ -66,7 +66,7 @@ Colours in the interactive version: **VPN path** (On-prem → CPE → two IPSec 
 | Service | Job here | Stops | The one setting |
 |---|---|---|---|
 | On-prem apps | The traffic that needs OCI | — | Routes 10.0.0.0/16 to the CPE |
-| CPE device | Obattin's VPN router; the CPE object in OCI records its public IP | — | cpe_ip_address (the default 203.0.113.1 is a documentation address, so tunnels stay DOWN until you set a real peer) |
+| CPE device | AgbabuLLC's VPN router; the CPE object in OCI records its public IP | — | cpe_ip_address (the default 203.0.113.1 is a documentation address, so tunnels stay DOWN until you set a real peer) |
 | FastConnect partner | A carrier-provided private circuit | — | Stays PENDING_PROVIDER until a real carrier provisions it |
 | oci-net-ipsec-vpn | Two encrypted tunnels to two Oracle headends | A single headend failure taking the link down | BGP on both tunnels; inside /30s 10.10.0.0/30 and 10.10.0.4/30 |
 | FastConnect VC | Private virtual circuit on the same DRG | Internet dependence once live | enable_fastconnect = false by default (port-hour billing) |

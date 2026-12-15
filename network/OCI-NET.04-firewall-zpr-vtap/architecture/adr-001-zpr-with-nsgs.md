@@ -3,7 +3,7 @@
 **Status:** accepted · **Project:** OCI-NET.04 · **Date:** 2026-12-15
 
 ## Context
-Auditors found that one mistyped NSG rule could expose the database. Obattin wanted a control that follows the workload rather than its IP and that holds even when an NSG is wrong.
+Auditors found that one mistyped NSG rule could expose the database. AgbabuLLC wanted a control that follows the workload rather than its IP and that holds even when an NSG is wrong.
 
 ## Options
 |  | A. NSGs only | B. ZPR only | C. NSGs + ZPR (chosen) |

@@ -1,6 +1,6 @@
 # OCI-SEC.05 · Cloud Guard, security zones and vulnerability scanning
 
-Obattin wants misconfigurations caught and fixed automatically, production that physically can't be made public, and every server scanned each week.
+AgbabuLLC wants misconfigurations caught and fixed automatically, production that physically can't be made public, and every server scanned each week.
 
 ## What you build
 

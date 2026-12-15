@@ -2,7 +2,7 @@
 
 A short STRIDE pass on the response itself. Nothing here has been tested against a live tenancy yet.
 
-| Threat | Example at Obattin | Control in this lab | Left for later |
+| Threat | Example at AgbabuLLC | Control in this lab | Left for later |
 |---|---|---|---|
 | **Spoofing:** the attacker keeps another credential | Only the API key is deleted; an auth token still works | contain-user.sh removes every credential type and deactivates the user | — |
 | **Tampering:** evidence changed | The timeline is edited later | JSON + SHA-256; evidence bucket with 7-year retention | Lock retention for a real incident |

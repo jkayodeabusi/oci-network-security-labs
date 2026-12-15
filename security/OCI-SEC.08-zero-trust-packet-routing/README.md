@@ -1,6 +1,6 @@
 # OCI-SEC.08 · Zero Trust Packet Routing across hub and spoke
 
-NSGs and security lists follow IP addresses. Obattin wants rules that follow the **workload**:
+NSGs and security lists follow IP addresses. AgbabuLLC wants rules that follow the **workload**:
 
 - web may call app on 8080
 - app may call db on 1521–1522

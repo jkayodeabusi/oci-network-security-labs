@@ -2,7 +2,7 @@
 
 A short STRIDE pass on the hub-and-spoke web estate. Nothing here has been tested against a live tenancy yet.
 
-| Threat | Example at Obattin | Control in this lab | Left for later |
+| Threat | Example at AgbabuLLC | Control in this lab | Left for later |
 |---|---|---|---|
 | **Tampering:** OWASP attacks | SQL injection in ?id= | WAF protection rules (LFI, RCE, PHP, XSS, SQLi) → 403 | Tuned rules and logging per rule key |
 | **Denial of service:** floods | 1100 requests a minute from one IP | Rate limit: 1000 req/60 s/IP → 429 for 300 s | DDoS protection at the edge |

@@ -6,8 +6,8 @@
 
 | | |
 |---|---|
-| **Company** | Obattin Inc. (fictional) |
-| **The problem** | Obattin's portal needs HTTPS only with TLS 1.2+, sticky sessions, a private database address that keeps client IPs, internal names that never leak, and a public name that fails over. |
+| **Company** | AgbabuLLC (fictional) |
+| **The problem** | AgbabuLLC's portal needs HTTPS only with TLS 1.2+, sticky sessions, a private database address that keeps client IPs, internal names that never leak, and a public name that fails over. |
 | **What must stay true** | Port 80 only redirects; TLS below 1.2 fails; internal names resolve only inside the VCN; www moves to the secondary when the primary is unhealthy. |
 | **Portfolio** | Network · project 5 of 10 |
 

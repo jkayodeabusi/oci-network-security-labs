@@ -1,6 +1,6 @@
 # OCI-NET.06 · Troubleshooting with flow logs and Path Analyzer
 
-When something can't connect, Obattin's on-call engineer needs evidence in minutes, not a guess. This project switches on flow logs for every prod subnet and saves the five diagnostic paths as Path Analyzer tests. It then breaks the network on purpose, five times, so you practise reading the evidence.
+When something can't connect, AgbabuLLC's on-call engineer needs evidence in minutes, not a guess. This project switches on flow logs for every prod subnet and saves the five diagnostic paths as Path Analyzer tests. It then breaks the network on purpose, five times, so you practise reading the evidence.
 
 ## What you build
 

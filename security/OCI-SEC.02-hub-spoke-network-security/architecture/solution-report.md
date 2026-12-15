@@ -6,8 +6,8 @@
 
 | | |
 |---|---|
-| **Company** | Obattin Inc. (fictional) |
-| **The problem** | Obattin's internet-facing web tier sits in a hub DMZ behind a WAF. Its app and database tiers sit in a spoke with no internet route of their own. Admins reach servers only through OCI Bastion, from one known IP. |
+| **Company** | AgbabuLLC (fictional) |
+| **The problem** | AgbabuLLC's internet-facing web tier sits in a hub DMZ behind a WAF. Its app and database tiers sit in a spoke with no internet route of their own. Admins reach servers only through OCI Bastion, from one known IP. |
 | **What must stay true** | OWASP attacks get 403, floods get 429; app admits 8080 only from the DMZ, db admits 1521 only from app; SSH only through Bastion from one /32. |
 | **Portfolio** | Security · project 2 of 10 |
 

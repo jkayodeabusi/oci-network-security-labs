@@ -38,7 +38,7 @@ variable "enable_discovery" {
 
 variable "discovery_schemas" {
   type    = list(string)
-  default = ["OBATTIN_HR"]
+  default = ["AGBABULLC_HR"]
 }
 
 locals {

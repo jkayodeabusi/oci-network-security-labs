@@ -1,6 +1,6 @@
 # OCI-SEC.01 · Secure landing zone
 
-Before anything else exists, Obattin needs compartment boundaries that make least privilege enforceable. It also needs five admin groups with no standing members, tags for cost and ownership, and every audit event kept for a year.
+Before anything else exists, AgbabuLLC needs compartment boundaries that make least privilege enforceable. It also needs five admin groups with no standing members, tags for cost and ownership, and every audit event kept for a year.
 
 ## What you build
 

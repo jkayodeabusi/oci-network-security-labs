@@ -6,8 +6,8 @@
 
 | | |
 |---|---|
-| **Company** | Obattin Inc. (fictional) |
-| **The problem** | Obattin wants misconfigurations caught and fixed automatically, production that physically can't be made public, and every server scanned each week. |
+| **Company** | AgbabuLLC (fictional) |
+| **The problem** | AgbabuLLC wants misconfigurations caught and fixed automatically, production that physically can't be made public, and every server scanned each week. |
 | **What must stay true** | A public sandbox bucket is made private without a human; public subnets and unencrypted storage are refused in workloads; weekly host scans. |
 | **Portfolio** | Security · project 5 of 10 |
 

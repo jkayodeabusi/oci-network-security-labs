@@ -2,7 +2,7 @@
 
 A short STRIDE pass on the cross-region DR link. Nothing here has been tested against a live tenancy yet.
 
-| Threat | Example at Obattin | Control in this lab | Left for later |
+| Threat | Example at AgbabuLLC | Control in this lab | Left for later |
 |---|---|---|---|
 | **Elevation of privilege:** DR bypasses inspection | A DR workload reaches prod spokes directly over the RPC | from-rpc DRG table sends spoke-bound traffic to the hub attachment first | Firewall at the hub next hop (OCI-NET.04) |
 | **Information disclosure:** replication over the internet | Data copied to Frankfurt through public endpoints | Remote peering over Oracle's backbone; DR hub egress through its own NAT only | Encryption in transit at the application layer |

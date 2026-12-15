@@ -3,7 +3,7 @@
 **Status:** accepted · **Project:** OCI-NET.02 · **Date:** 2026-12-15
 
 ## Context
-Obattin needs a private path from 192.168.0.0/16 into OCI now, and a path that doesn't depend on the internet later. FastConnect needs a carrier circuit and bills per port-hour; Site-to-Site VPN has no hourly charge.
+AgbabuLLC needs a private path from 192.168.0.0/16 into OCI now, and a path that doesn't depend on the internet later. FastConnect needs a carrier circuit and bills per port-hour; Site-to-Site VPN has no hourly charge.
 
 ## Options
 |  | A. VPN only | B. FastConnect only | C. VPN now, FastConnect on the same DRG later (chosen) |
@@ -14,7 +14,7 @@ Obattin needs a private path from 192.168.0.0/16 into OCI now, and a path that d
 | Re-addressing to add the other | n/a | n/a | None: same DRG, same tables |
 
 ## Decision
-**C.** Two BGP tunnels give Obattin a working, redundant link today. The FastConnect virtual circuit is in the same Terraform behind `enable_fastconnect = false` and attaches to the same DRG, so turning it on changes no addressing and no VCN routes.
+**C.** Two BGP tunnels give AgbabuLLC a working, redundant link today. The FastConnect virtual circuit is in the same Terraform behind `enable_fastconnect = false` and attaches to the same DRG, so turning it on changes no addressing and no VCN routes.
 
 ## Consequences
 - Until FastConnect is live, bandwidth and latency follow the internet path.

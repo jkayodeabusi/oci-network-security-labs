@@ -6,8 +6,8 @@
 
 | | |
 |---|---|
-| **Company** | Obattin Inc. (fictional) |
-| **The problem** | NSGs and security lists follow IP addresses. Obattin wants rules that follow the workload: web → app 8080, app → db 1521–1522, nothing else, even across VCNs and even if someone opens an NSG by mistake. |
+| **Company** | AgbabuLLC (fictional) |
+| **The problem** | NSGs and security lists follow IP addresses. AgbabuLLC wants rules that follow the workload: web → app 8080, app → db 1521–1522, nothing else, even across VCNs and even if someone opens an NSG by mistake. |
 | **What must stay true** | Four ZPR policies; endpoints labelled in enforce mode; web → db stays not reachable after break_open_db_nsg. |
 | **Portfolio** | Security · project 8 of 10 |
 

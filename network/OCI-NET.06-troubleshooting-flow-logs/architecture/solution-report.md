@@ -6,8 +6,8 @@
 
 | | |
 |---|---|
-| **Company** | Obattin Inc. (fictional) |
-| **The problem** | When something can't connect, Obattin's on-call engineer needs evidence in minutes, not a guess. |
+| **Company** | AgbabuLLC (fictional) |
+| **The problem** | When something can't connect, AgbabuLLC's on-call engineer needs evidence in minutes, not a guess. |
 | **What must stay true** | Every prod subnet logs ACCEPT and REJECT; the five key paths are saved tests with their expected verdict in the name. |
 | **Portfolio** | Network · project 6 of 10 |
 
@@ -15,7 +15,7 @@
 
 ## 1. The business scenario
 
-Most outage calls at Obattin start with 'the network is broken' and end with something else. This project gives on-call two kinds of evidence: Path Analyzer, which reads the configuration and says where a path stops, and flow logs, which record what really happened. Five break-it drills teach which evidence points where, including the two cases where both are green because the problem is higher up the stack.
+Most outage calls at AgbabuLLC start with 'the network is broken' and end with something else. This project gives on-call two kinds of evidence: Path Analyzer, which reads the configuration and says where a path stops, and flow logs, which record what really happened. Five break-it drills teach which evidence points where, including the two cases where both are green because the problem is higher up the stack.
 
 ## 2. The journey, step by step
 

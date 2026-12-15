@@ -6,8 +6,8 @@
 
 | | |
 |---|---|
-| **Company** | Obattin Inc. (fictional) |
-| **The problem** | Obattin's staff should sign in with the corporate IdP, servers and functions need API access without keys on disk, and automation accounts must work only from the corporate network. |
+| **Company** | AgbabuLLC (fictional) |
+| **The problem** | AgbabuLLC's staff should sign in with the corporate IdP, servers and functions need API access without keys on disk, and automation accounts must work only from the corporate network. |
 | **What must stay true** | No local passwords for staff; instances read only app-* secrets; API operators' rights apply only from oci-sec-corp-network. |
 | **Portfolio** | Security · project 3 of 10 |
 
@@ -91,7 +91,7 @@ Colours in the interactive version: **Federation** (Staff sign in at Keycloak; t
 |---|---|---|
 | 1 · Federation (console) | Keycloak SAML IdP, JIT provisioning, group mapping | Staff with no OCI passwords |
 | 2 · Dynamic groups | oci-sec-workload-instances, oci-sec-ir-functions and their policy | API access with no keys |
-| 3 · Network source | oci-sec-corp-network, oci-sec-api-operators and the conditional policy | Automation that only works from Obattin |
+| 3 · Network source | oci-sec-corp-network, oci-sec-api-operators and the conditional policy | Automation that only works from AgbabuLLC |
 
 ## 6. Checks
 

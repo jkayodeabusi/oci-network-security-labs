@@ -6,8 +6,8 @@
 
 | | |
 |---|---|
-| **Company** | Obattin Inc. (fictional) |
-| **The problem** | Obattin needs a production network and a non-production network that can't reach each other, and three production tiers where each tier talks only to the next. |
+| **Company** | AgbabuLLC (fictional) |
+| **The problem** | AgbabuLLC needs a production network and a non-production network that can't reach each other, and three production tiers where each tier talks only to the next. |
 | **What must stay true** | Internet reaches the web tier only; app reaches db only; the db tier has no internet route; prod and non-prod never route to each other. |
 | **Portfolio** | Network · project 1 of 10 |
 
@@ -15,7 +15,7 @@
 
 ## 1. The business scenario
 
-Obattin Inc. is moving its customer portal to OCI. Security asked for two things before any workload lands: production and non-production must be separate networks with no path between them, and inside production the web, app and database tiers must be chained so a compromised web server can't talk to the database. Both VCNs attach to one shared DRG, which every later project builds on, so the DRG itself must not become the bridge.
+AgbabuLLC is moving its customer portal to OCI. Security asked for two things before any workload lands: production and non-production must be separate networks with no path between them, and inside production the web, app and database tiers must be chained so a compromised web server can't talk to the database. Both VCNs attach to one shared DRG, which every later project builds on, so the DRG itself must not become the bridge.
 
 ## 2. The journey, step by step
 
@@ -99,7 +99,7 @@ Colours in the interactive version: **Customer path** (Internet → IGW → web 
 | isolated-rt | Database subnet routing | Any internet path from the database | One rule: Oracle services → SGW |
 | oci-net-shared-drg | The one router both VCNs (and later the VPN, hub and DR) attach to | — | Both VCN attachments use DRG route table oci-net-drg-rt-isolated-vcns |
 | drg-rt-isolated-vcns | Lets each VCN learn on-prem routes and nothing else | prod ↔ non-prod routing through the DRG (review X8) | Import route distribution: match IPSEC_TUNNEL, VIRTUAL_CIRCUIT |
-| On-premises | Obattin's data centre, connected in OCI-NET.02 | — | — |
+| On-premises | AgbabuLLC's data centre, connected in OCI-NET.02 | — | — |
 | non-prod app | Developers' app subnet | — | Private subnet, route 0/0 → NAT |
 | non-prod db | Developers' database subnet | — | Private subnet |
 | nonprod-sl | Subnet rules for non-prod (no NSG chain here) | Traffic from outside 10/8 | All from 10.0.0.0/8, ICMP 3/4 |

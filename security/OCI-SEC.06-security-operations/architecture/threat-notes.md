@@ -2,7 +2,7 @@
 
 A short STRIDE pass on security operations. Nothing here has been tested against a live tenancy yet.
 
-| Threat | Example at Obattin | Control in this lab | Left for later |
+| Threat | Example at AgbabuLLC | Control in this lab | Left for later |
 |---|---|---|---|
 | **Elevation of privilege:** a policy change goes unnoticed | An attacker adds themselves to an admin group | Events rules for policy, group, IdP, key and network changes → topic → email | Response playbook (OCI-SEC.10) |
 | **Tampering:** writes in root | A policy created in root to avoid compartment-level review | oci-sec-root-write-alerts connector on POST/PUT/PATCH/DELETE in root | — |

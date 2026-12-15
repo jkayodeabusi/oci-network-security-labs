@@ -6,8 +6,8 @@
 
 | | |
 |---|---|
-| **Company** | Obattin Inc. (fictional) |
-| **The problem** | If London fails, Obattin runs from Frankfurt. The two regions need a private link, and traffic between them must still cross the primary hub's inspection point. |
+| **Company** | AgbabuLLC (fictional) |
+| **The problem** | If London fails, AgbabuLLC runs from Frankfurt. The two regions need a private link, and traffic between them must still cross the primary hub's inspection point. |
 | **What must stay true** | Spokes reach the DR hub only through the primary hub next hop; nothing bypasses inspection; no public internet between regions. |
 | **Portfolio** | Network · project 7 of 10 |
 
@@ -15,7 +15,7 @@
 
 ## 1. The business scenario
 
-Obattin's regulator expects a tested recovery plan. This project builds a DR hub in eu-frankfurt-1 and peers the two DRGs over Oracle's backbone with a Remote Peering Connection. Replication and failover tests go across it, and the primary DRG's route tables make sure traffic from the spokes still goes through the hub first. It needs a paid account, because Free Tier tenancies are limited to the home region (review N18).
+AgbabuLLC's regulator expects a tested recovery plan. This project builds a DR hub in eu-frankfurt-1 and peers the two DRGs over Oracle's backbone with a Remote Peering Connection. Replication and failover tests go across it, and the primary DRG's route tables make sure traffic from the spokes still goes through the hub first. It needs a paid account, because Free Tier tenancies are limited to the home region (review N18).
 
 ## 2. The journey, step by step
 

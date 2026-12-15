@@ -6,8 +6,8 @@
 
 | | |
 |---|---|
-| **Company** | Obattin Inc. (fictional) |
-| **The problem** | Before anything else exists, Obattin needs compartment boundaries that make least privilege enforceable, admin groups with no standing members, ownership tags, and every audit event kept for a year. |
+| **Company** | AgbabuLLC (fictional) |
+| **The problem** | Before anything else exists, AgbabuLLC needs compartment boundaries that make least privilege enforceable, admin groups with no standing members, ownership tags, and every audit event kept for a year. |
 | **What must stay true** | Four sibling compartments; five groups with 0 members; one policy per group scoped by compartment OCID; audit events exported to a bucket with lifecycle rules. |
 | **Portfolio** | Security · project 1 of 10 |
 
@@ -15,7 +15,7 @@
 
 ## 1. The business scenario
 
-Obattin is opening its OCI tenancy. Every later project lands in one of four compartments, so the boundaries have to be right first. The source design nested them, which would have let a grant on security cascade into network, workloads and sandbox (review S1). Here they are siblings, each admin group gets one policy that names one compartment, and the audit trail leaves the logging service for a bucket the SOC controls.
+AgbabuLLC is opening its OCI tenancy. Every later project lands in one of four compartments, so the boundaries have to be right first. The source design nested them, which would have let a grant on security cascade into network, workloads and sandbox (review S1). Here they are siblings, each admin group gets one policy that names one compartment, and the audit trail leaves the logging service for a bucket the SOC controls.
 
 ## 2. The journey, step by step
 

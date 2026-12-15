@@ -3,7 +3,7 @@
 **Status:** accepted · **Project:** OCI-NET.07 · **Date:** 2026-12-15
 
 ## Context
-Obattin needs London–Frankfurt connectivity for replication and failover tests, without losing the inspection point.
+AgbabuLLC needs London–Frankfurt connectivity for replication and failover tests, without losing the inspection point.
 
 ## Options
 |  | A. RPC routes straight to spokes | B. RPC via the hub next hop (chosen) | C. VPN over the internet between regions |

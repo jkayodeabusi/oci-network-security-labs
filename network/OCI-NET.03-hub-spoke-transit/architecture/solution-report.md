@@ -6,8 +6,8 @@
 
 | | |
 |---|---|
-| **Company** | Obattin Inc. (fictional) |
-| **The problem** | Each Obattin app team gets a spoke VCN. Spokes may not talk directly or reach the internet on their own: every flow crosses one inspection point in a hub. |
+| **Company** | AgbabuLLC (fictional) |
+| **The problem** | Each AgbabuLLC app team gets a spoke VCN. Spokes may not talk directly or reach the internet on their own: every flow crosses one inspection point in a hub. |
 | **What must stay true** | spoke ↔ spoke and spoke → internet both cross the hub next hop, in both directions; there is no path around it. |
 | **Portfolio** | Network · project 3 of 10 |
 
@@ -15,7 +15,7 @@
 
 ## 1. The business scenario
 
-Obattin's app teams want their own networks, and security wants one place to inspect every flow between them and to the internet. The source design pointed the hub's DRG attachment at a NAT gateway, which OCI doesn't allow (review X2). This build puts a forwarding VM's private IP in the hub as the next hop; OCI-NET.04 later swaps it for a Network Firewall by changing one variable.
+AgbabuLLC's app teams want their own networks, and security wants one place to inspect every flow between them and to the internet. The source design pointed the hub's DRG attachment at a NAT gateway, which OCI doesn't allow (review X2). This build puts a forwarding VM's private IP in the hub as the next hop; OCI-NET.04 later swaps it for a Network Firewall by changing one variable.
 
 ## 2. The journey, step by step
 

@@ -1,6 +1,6 @@
 # OCI-SEC.02 · Hub-and-spoke network security
 
-Obattin's internet-facing web tier sits in a hub DMZ behind a WAF. Its app and database tiers sit in a spoke with no internet route of their own. Admins reach servers only through OCI Bastion, from one known IP.
+AgbabuLLC's internet-facing web tier sits in a hub DMZ behind a WAF. Its app and database tiers sit in a spoke with no internet route of their own. Admins reach servers only through OCI Bastion, from one known IP.
 
 ## What you build
 

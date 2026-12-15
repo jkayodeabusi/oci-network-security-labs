@@ -6,8 +6,8 @@
 
 | | |
 |---|---|
-| **Company** | Obattin Inc. (fictional) |
-| **The problem** | Obattin's regulators want customer data encrypted with keys the company controls, database passwords no human ever types, and proof that destroying a key destroys the data. |
+| **Company** | AgbabuLLC (fictional) |
+| **The problem** | AgbabuLLC's regulators want customer data encrypted with keys the company controls, database passwords no human ever types, and proof that destroying a key destroys the data. |
 | **What must stay true** | HSM-protected master key on the audit bucket; vault-generated secret never in Terraform state; crypto-shred demo stops at disable. |
 | **Portfolio** | Security · project 4 of 10 |
 
@@ -63,7 +63,7 @@ Colours in the interactive version: **Protected data** (Master key → audit buc
 | Service | Job here | Stops | The one setting |
 |---|---|---|---|
 | oci-sec-vault | Holds keys and secrets | — | DEFAULT vault (no vault-hour charge); VIRTUAL_PRIVATE is a paid option |
-| oci-sec-master-key | Customer-managed key for Obattin's data | — | protection_mode = HSM |
+| oci-sec-master-key | Customer-managed key for AgbabuLLC's data | — | protection_mode = HSM |
 | oci-sec-shred-demo-key | — | — | — |
 | app-db-password | Database password no human types | Reuse of earlier versions | Vault-generated (DBPASSWORD template, 24 chars); no content in Terraform state |
 | Key service policy | Lets Object Storage and Block Volume use keys in oci-sec-security | — | — |

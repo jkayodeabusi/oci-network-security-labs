@@ -2,7 +2,7 @@
 
 A short STRIDE pass on hub-and-spoke transit: what one inspection point protects, and what it creates. Nothing here has been tested against a live tenancy yet.
 
-| Threat | Example at Obattin | Control in this lab | Left for later |
+| Threat | Example at AgbabuLLC | Control in this lab | Left for later |
 |---|---|---|---|
 | **Elevation of privilege:** spoke-to-spoke lateral movement | Malware in spoke-a scans spoke-b | Spokes have one route (0/0 → DRG); the from-spokes table sends everything to the hub next hop | Firewall policy with IDS at that next hop (OCI-NET.04) |
 | **Information disclosure:** a spoke goes straight to the internet | A team adds its own NAT gateway | No gateways in the spokes; egress only through the hub NAT, after the router | Security zone refuses internet gateways in workloads (OCI-SEC.05) |

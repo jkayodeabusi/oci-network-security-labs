@@ -16,7 +16,7 @@ flowchart LR
   end
   datasafe["Data Safe<br/>oci-sec-adb-target"]
   assess["Security assessment<br/>weekly"]
-  sdm["oci-sec-hr-sdm<br/>schema OBATTIN_HR · no sample values"]
+  sdm["oci-sec-hr-sdm<br/>schema AGBABULLC_HR · no sample values"]
   mask["oci-sec-hr-masking<br/>format per column"]
   clone["ADB clone<br/>masked copy for developers"]
   seed -- "as ADMIN" --> adbfree

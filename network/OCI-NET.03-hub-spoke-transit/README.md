@@ -1,6 +1,6 @@
 # OCI-NET.03 · Hub-and-spoke with transit routing
 
-Obattin's application teams each get a spoke VCN. Spokes may not talk to each other directly or reach the internet on their own. Every flow goes through one inspection point in a hub, and OCI-NET.04 swaps that point for a Network Firewall.
+AgbabuLLC's application teams each get a spoke VCN. Spokes may not talk to each other directly or reach the internet on their own. Every flow goes through one inspection point in a hub, and OCI-NET.04 swaps that point for a Network Firewall.
 
 ## What you build
 

@@ -2,7 +2,7 @@
 
 A short STRIDE pass on application delivery and DNS. Nothing here has been tested against a live tenancy yet.
 
-| Threat | Example at Obattin | Control in this lab | Left for later |
+| Threat | Example at AgbabuLLC | Control in this lab | Left for later |
 |---|---|---|---|
 | **Information disclosure:** plain HTTP or weak TLS | A login page over HTTP, or a TLS 1.0 downgrade | :80 only redirects (301); the HTTPS listener uses oci-tls-12-13-wider-ssl-cipher-suite-v1 | Certificates from Certificates service instead of self-signed |
 | **Information disclosure:** internal names leak | db.internal.example.com resolves from the internet and maps the estate | The zone is in a private view attached to this VCN's resolver only | Hybrid forwarding for on-prem callers (OCI-NET.08) |

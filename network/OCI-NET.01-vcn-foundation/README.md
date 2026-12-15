@@ -1,6 +1,6 @@
 # OCI-NET.01 · VCN foundation and segmentation
 
-Obattin Inc. needs a production network and a non-production network that can't reach each other, plus three tiers in production where each tier talks only to the next one.
+AgbabuLLC needs a production network and a non-production network that can't reach each other, plus three tiers in production where each tier talks only to the next one.
 
 ## What you build
 

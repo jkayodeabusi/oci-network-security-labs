@@ -1,6 +1,6 @@
 # OCI Network and Security Labs
 
-There are two Oracle Cloud Infrastructure portfolios of ten projects each: **network** and **security**. Both are set at the fictional company *Obattin*. Every project ships three things:
+There are two Oracle Cloud Infrastructure portfolios of ten projects each: **network** and **security**. Both are set at the fictional company *AgbabuLLC*. Every project ships three things:
 
 - **Terraform** that builds the end state.
 - A **console click-through guide** that reaches the same state by hand.

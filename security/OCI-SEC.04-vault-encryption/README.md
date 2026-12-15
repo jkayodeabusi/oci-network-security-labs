@@ -1,6 +1,6 @@
 # OCI-SEC.04 · Vault and data encryption
 
-Obattin's regulators want customer data encrypted with keys the company controls. They also want database passwords that no human ever types, and proof that destroying a key destroys the data.
+AgbabuLLC's regulators want customer data encrypted with keys the company controls. They also want database passwords that no human ever types, and proof that destroying a key destroys the data.
 
 ## What you build
 

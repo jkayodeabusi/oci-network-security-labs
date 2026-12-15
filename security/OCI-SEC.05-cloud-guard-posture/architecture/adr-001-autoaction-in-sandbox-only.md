@@ -3,7 +3,7 @@
 **Status:** accepted · **Project:** OCI-SEC.05 · **Date:** 2026-12-15
 
 ## Context
-Obattin wants misconfigurations fixed without waiting for a human, without a responder surprising production.
+AgbabuLLC wants misconfigurations fixed without waiting for a human, without a responder surprising production.
 
 ## Options
 |  | A. Alert only everywhere | B. AUTOACTION everywhere | C. AUTOACTION in sandbox, security zone in workloads (chosen) |

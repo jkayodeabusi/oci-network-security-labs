@@ -6,9 +6,9 @@
 
 | | |
 |---|---|
-| **Company** | Obattin Inc. (fictional) |
-| **The problem** | Obattin holds HR data. It needs to know where every sensitive column is, give developers masked copies, and keep its audit trail tamper-proof. |
-| **What must stay true** | Weekly security assessment; a sensitive data model over OBATTIN_HR; a masking policy applied only to clones; a one-year retention rule on the audit bucket. |
+| **Company** | AgbabuLLC (fictional) |
+| **The problem** | AgbabuLLC holds HR data. It needs to know where every sensitive column is, give developers masked copies, and keep its audit trail tamper-proof. |
+| **What must stay true** | Weekly security assessment; a sensitive data model over AGBABULLC_HR; a masking policy applied only to clones; a one-year retention rule on the audit bucket. |
 | **Portfolio** | Security · project 9 of 10 |
 
 ---
@@ -44,7 +44,7 @@ flowchart LR
   end
   datasafe["Data Safe<br/>oci-sec-adb-target"]
   assess["Security assessment<br/>weekly"]
-  sdm["oci-sec-hr-sdm<br/>schema OBATTIN_HR · no sample values"]
+  sdm["oci-sec-hr-sdm<br/>schema AGBABULLC_HR · no sample values"]
   mask["oci-sec-hr-masking<br/>format per column"]
   clone["ADB clone<br/>masked copy for developers"]
   seed -- "as ADMIN" --> adbfree
@@ -67,7 +67,7 @@ Colours in the interactive version: **Classify and mask** (Seed → ADB → Data
 | sql/01-seed.sql | — | — | — |
 | oci-sec-adb | The HR database in free mode | — | Public endpoint allowed only from client_cidrs; Oracle-managed key |
 | oci-sec-adb (paid) | The HR database in paid mode | — | Private endpoint in oci-sec-spoke-db, NSG db, OCI-SEC.04 master key |
-| Database Vault realm | Blocks even ADMIN from HR data | SELECT * FROM obattin_hr.employees as ADMIN (ORA-01031) | — |
+| Database Vault realm | Blocks even ADMIN from HR data | SELECT * FROM agbabullc_hr.employees as ADMIN (ORA-01031) | — |
 | Data Safe | Registers the ADB as a target | — | Public connection in free mode; Data Safe private endpoint in paid mode |
 | Security assessment | Users, privileges, encryption, auditing | — | — |
 | oci-sec-hr-sdm | Finds sensitive columns | — | enable_discovery = true after seeding |

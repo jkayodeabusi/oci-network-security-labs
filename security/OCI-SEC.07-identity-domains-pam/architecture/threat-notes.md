@@ -2,7 +2,7 @@
 
 A short STRIDE pass on privileged access. Nothing here has been tested against a live tenancy yet.
 
-| Threat | Example at Obattin | Control in this lab | Left for later |
+| Threat | Example at AgbabuLLC | Control in this lab | Left for later |
 |---|---|---|---|
 | **Spoofing:** password-only admins | A phished admin password | MFA (TOTP, FIDO2, bypass codes); sign-on rule for admin groups | Phishing-resistant FIDO2 only |
 | **Elevation of privilege:** hijacked sessions | An unattended console left signed in | Session 60 min; 15-minute re-auth for admins | — |

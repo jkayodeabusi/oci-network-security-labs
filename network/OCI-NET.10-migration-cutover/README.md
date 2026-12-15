@@ -1,6 +1,6 @@
 # OCI-NET.10 · Data-centre migration and DNS cutover
 
-Obattin moves its customer portal from the data centre to OCI. The move has a temporary sync tunnel, a parallel run, a DNS switch with a one-apply rollback, and go/no-go gates that a script can check.
+AgbabuLLC moves its customer portal from the data centre to OCI. The move has a temporary sync tunnel, a parallel run, a DNS switch with a one-apply rollback, and go/no-go gates that a script can check.
 
 ## What you build
 

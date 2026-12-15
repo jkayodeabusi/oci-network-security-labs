@@ -1,6 +1,6 @@
 # OCI-NET.09 · Network observability
 
-Obattin's NOC wants to know about a broken tunnel or a dead backend before customers do. It also wants a scheduled way to prove that the important paths still work.
+AgbabuLLC's NOC wants to know about a broken tunnel or a dead backend before customers do. It also wants a scheduled way to prove that the important paths still work.
 
 ## What you build
 

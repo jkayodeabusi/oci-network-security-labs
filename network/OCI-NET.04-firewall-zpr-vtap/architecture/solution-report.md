@@ -6,8 +6,8 @@
 
 | | |
 |---|---|
-| **Company** | Obattin Inc. (fictional) |
-| **The problem** | Obattin wants three layers on the same traffic: a firewall that inspects east-west flows, identity-based rules that hold even if an NSG is opened by mistake, and a copy of app traffic for forensics. |
+| **Company** | AgbabuLLC (fictional) |
+| **The problem** | AgbabuLLC wants three layers on the same traffic: a firewall that inspects east-west flows, identity-based rules that hold even if an NSG is opened by mistake, and a copy of app traffic for forensics. |
 | **What must stay true** | web → app → db only, enforced by ZPR as well as NSGs; spoke-to-spoke traffic inspected with IDS; default deny last. |
 | **Portfolio** | Network · project 4 of 10 |
 
@@ -15,7 +15,7 @@
 
 ## 1. The business scenario
 
-Obattin's auditors found that one mistyped NSG rule could expose the database. They asked for a second, independent control that follows the workload rather than its IP, a firewall with intrusion detection between spokes, and a way to capture app traffic during an incident. The firewall is paid ($2.75/hour), so it sits behind a switch that defaults off.
+AgbabuLLC's auditors found that one mistyped NSG rule could expose the database. They asked for a second, independent control that follows the workload rather than its IP, a firewall with intrusion detection between spokes, and a way to capture app traffic during an incident. The firewall is paid ($2.75/hour), so it sits behind a switch that defaults off.
 
 ## 2. The journey, step by step
 

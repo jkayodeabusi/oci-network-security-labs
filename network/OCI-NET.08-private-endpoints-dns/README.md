@@ -1,6 +1,6 @@
 # OCI-NET.08 · Private endpoints and hybrid DNS
 
-Obattin's auditors want Object Storage and the database reachable only from inside the VCN, never over the internet. Its on-prem names (`corp.example.local`) must also resolve from OCI.
+AgbabuLLC's auditors want Object Storage and the database reachable only from inside the VCN, never over the internet. Its on-prem names (`corp.example.local`) must also resolve from OCI.
 
 ## What you build
 

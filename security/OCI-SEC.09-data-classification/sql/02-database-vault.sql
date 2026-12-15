@@ -14,13 +14,13 @@ SELECT * FROM DBA_DV_STATUS;
 -- 3. As dv_owner: a realm around the HR schema. Only the app account may use it.
 BEGIN
   DBMS_MACADM.CREATE_REALM(
-    realm_name    => 'Obattin HR Realm',
-    description   => 'Protects OBATTIN_HR from privileged users',
+    realm_name    => 'AgbabuLLC HR Realm',
+    description   => 'Protects AGBABULLC_HR from privileged users',
     enabled       => DBMS_MACUTL.G_YES,
     audit_options => DBMS_MACUTL.G_REALM_AUDIT_FAIL,
     realm_type    => 1);  -- mandatory realm: blocks object owners and system privileges alike
-  DBMS_MACADM.ADD_OBJECT_TO_REALM('Obattin HR Realm', 'OBATTIN_HR', '%', '%');
+  DBMS_MACADM.ADD_OBJECT_TO_REALM('AgbabuLLC HR Realm', 'AGBABULLC_HR', '%', '%');
 END;
 /
 -- 4. Test as ADMIN: this should now fail with ORA-01031 / ORA-47401.
--- SELECT * FROM obattin_hr.employees;
+-- SELECT * FROM agbabullc_hr.employees;

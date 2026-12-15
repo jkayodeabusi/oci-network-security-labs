@@ -3,7 +3,7 @@
 **Status:** accepted · **Project:** OCI-NET.10 · **Date:** 2026-12-15
 
 ## Context
-Obattin wants a cutover that is one change forward and one change back, and a yes/no answer before making it.
+AgbabuLLC wants a cutover that is one change forward and one change back, and a yes/no answer before making it.
 
 ## Options
 |  | A. Manual DNS edits | B. Weighted traffic split | C. Variable switch + alarm gates (chosen) |

@@ -6,8 +6,8 @@
 
 | | |
 |---|---|
-| **Company** | Obattin Inc. (fictional) |
-| **The problem** | Obattin's SOC needs network flow evidence, an archive outside the logging service, an alert within minutes when IAM, identity providers, keys or the perimeter change, and an alert for any direct write in the root compartment. |
+| **Company** | AgbabuLLC (fictional) |
+| **The problem** | AgbabuLLC's SOC needs network flow evidence, an archive outside the logging service, an alert within minutes when IAM, identity providers, keys or the perimeter change, and an alert for any direct write in the root compartment. |
 | **What must stay true** | Five CIS OCI 4.x Events rules and a root-write connector all reach one topic; flow logs kept 90 days and archived to the audit bucket. |
 | **Portfolio** | Security · project 6 of 10 |
 

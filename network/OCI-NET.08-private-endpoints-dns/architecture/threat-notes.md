@@ -2,7 +2,7 @@
 
 A short STRIDE pass on private endpoints and hybrid DNS. Nothing here has been tested against a live tenancy yet.
 
-| Threat | Example at Obattin | Control in this lab | Left for later |
+| Threat | Example at AgbabuLLC | Control in this lab | Left for later |
 |---|---|---|---|
 | **Information disclosure:** Object Storage over the public endpoint | App servers upload reports through NAT | Object Storage private endpoint in the app subnet; NSG endpoints admits 443 from 10.0/16 | Bucket policies that require the private endpoint |
 | **Information disclosure:** a public database | ADB reachable from the internet with a leaked password | Private ADB: private endpoint only, NSG db, no public access | Data Safe assessment (OCI-SEC.09) |

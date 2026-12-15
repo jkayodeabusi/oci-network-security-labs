@@ -1,6 +1,6 @@
 # OCI-SEC.09 · Data classification, masking and retention
 
-Obattin holds HR data: names, national IDs, salaries, bank and card numbers. It needs to know where every sensitive column is, and to give developers masked copies. It also has to keep its audit trail tamper-proof.
+AgbabuLLC holds HR data: names, national IDs, salaries, bank and card numbers. It needs to know where every sensitive column is, and to give developers masked copies. It also has to keep its audit trail tamper-proof.
 
 ## Choose a mode
 
@@ -19,7 +19,7 @@ Obattin holds HR data: names, national IDs, salaries, bank and card numbers. It 
 - Data Safe enabled for the tenancy, with the ADB registered as `oci-sec-adb-target`.
 - A weekly **security assessment** (users, privileges, encryption, auditing).
 - After you seed data (`enable_discovery = true`):
-  - sensitive data model `oci-sec-hr-sdm` over schema `OBATTIN_HR`, with sample-value collection off;
+  - sensitive data model `oci-sec-hr-sdm` over schema `AGBABULLC_HR`, with sample-value collection off;
   - masking policy `oci-sec-hr-masking`, built from every column the model found.
 - [sql/01-seed.sql](sql/01-seed.sql): synthetic HR data. [sql/02-database-vault.sql](sql/02-database-vault.sql): a realm that blocks even ADMIN. [sql/03-rotate-admin.sql](sql/03-rotate-admin.sql).
 - Audit-bucket retention is switched on in **OCI-SEC.01** (`audit_retention_days = 365`). It's **not locked**.
@@ -54,7 +54,7 @@ terraform output -raw admin_password       # for Database Actions; rotate after 
 | Data Safe → Data discovery → `oci-sec-hr-sdm` | columns found: email, phone, date of birth, national ID, salary, bank account, card number |
 | Data Safe → Data masking → `oci-sec-hr-masking` | a masking format per column |
 | Object storage → oci-sec-audit-logs → try to delete an `audit/` object | refused: retention rule |
-| (paid mode) run sql/02, then `SELECT * FROM obattin_hr.employees` as ADMIN | ORA-01031 / realm violation |
+| (paid mode) run sql/02, then `SELECT * FROM agbabullc_hr.employees` as ADMIN | ORA-01031 / realm violation |
 
 To run the masking job, apply the policy to a **clone** of the database, never the source. Clone with **Autonomous Database → More actions → Create clone**, then **Data masking → Mask sensitive data** against the clone's target.
 

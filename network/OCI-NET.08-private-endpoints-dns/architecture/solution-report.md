@@ -6,8 +6,8 @@
 
 | | |
 |---|---|
-| **Company** | Obattin Inc. (fictional) |
-| **The problem** | Obattin's auditors want Object Storage and the database reachable only from inside the VCN, and on-prem names (corp.example.local) must resolve from OCI. |
+| **Company** | AgbabuLLC (fictional) |
+| **The problem** | AgbabuLLC's auditors want Object Storage and the database reachable only from inside the VCN, and on-prem names (corp.example.local) must resolve from OCI. |
 | **What must stay true** | Bucket and database traffic stays on private IPs; the public Object Storage name is untouched; on-prem names resolve through the tunnel. |
 | **Portfolio** | Network · project 8 of 10 |
 

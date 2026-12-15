@@ -8,7 +8,7 @@ Source step numbers are in brackets. **Fixed:** marks a change from the source d
 
 **In Keycloak:**
 
-1. Create realm `obattin`.
+1. Create realm `agbabullc`.
 2. **Clients → Create client**, type **SAML**:
    - Client ID: the OCI domain's **Provider ID**. Get it from OCI: **Domains → Default → Security → Identity providers → Export SAML metadata**; it's the `entityID`.
    - Valid redirect URI: the domain URL + `/*`.
@@ -21,14 +21,14 @@ Source step numbers are in brackets. **Fixed:** marks a change from the source d
 **In OCI:**
 
 1. **Identity & Security → Domains → Default → Security → Identity providers → Add IdP → Add SAML IdP**.
-2. Name `keycloak-obattin`. **Import identity provider metadata** = the Keycloak XML.
+2. Name `keycloak-agbabullc`. **Import identity provider metadata** = the Keycloak XML.
 3. Map user identity: requested NameID format **Email address**. The IdP user attribute is the NameID, which maps to the domain user attribute **Primary email address**.
 4. **Configure JIT**: enable **Just-in-time provisioning**, create new users and update existing ones.
    - Attribute mapping: email → primary email.
    - Group membership: **Assign group mapping**. IdP group attribute `groups`, mapping `oci-admins` → `oci-sec-auditors`.
 
    Map to the read-only group first, and prove it works before you map to anything stronger.
-5. **Activate** the IdP. Then **Security → IdP policies → Default IdP policy → Add rule**, and add `keycloak-obattin` next to *Username-Password*.
+5. **Activate** the IdP. Then **Security → IdP policies → Default IdP policy → Add rule**, and add `keycloak-agbabullc` next to *Username-Password*.
 
    Keep local sign-in for your own admin account as a break-glass path.
 6. Test in a private window.
