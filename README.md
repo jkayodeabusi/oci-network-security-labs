@@ -1,4 +1,4 @@
-# OCI Security Labs
+# OCI Network and Security Labs
 
 There are two Oracle Cloud Infrastructure portfolios of ten projects each: **network** and **security**. Both are set at the fictional company *Obattin*. Every project ships three things:
 
